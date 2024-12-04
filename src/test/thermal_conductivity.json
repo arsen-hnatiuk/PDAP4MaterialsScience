@@ -3,7 +3,7 @@
     "property_key": "log kappa_L",
     "desc_dim": 2,
     "n_sis_select": 10,
-    "max_rung": 2,
+    "max_rung": 3,
     "calc_type": "regression",
     "min_abs_feat_val": 1e-25,
     "max_abs_feat_val": 1e20,
