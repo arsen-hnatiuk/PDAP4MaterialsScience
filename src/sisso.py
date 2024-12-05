@@ -25,6 +25,7 @@ class SISSO:
         sis_subspace_size: int = 25,
         nbr_residuals: int = 10,
     ) -> list:
+        start_time = time.time()
         output = []
         active_set = np.array([], dtype=int)
         iterate = np.zeros(len(self.target))
@@ -32,7 +33,6 @@ class SISSO:
         errors = np.array([np.linalg.norm(residual) for residual in residuals])
         n = 1
         while n <= max_iterations:
-            start_time = time.time()
             # SIS
             try:
                 correlations = np.maximum(
@@ -98,7 +98,7 @@ class SISSO:
             logging.info(f"Number of combinations: {combinatorial_counter}")
             logging.info(f"Optimal combination: {optimal_combination}")
             logging.info(f"Optimal coefficients: {optimal_coefficients}")
-            logging.info(f"Time of iteration: {iteration_time}")
+            logging.info(f"Total time: {iteration_time}")
             logging.info("------------------")
             n += 1
 
