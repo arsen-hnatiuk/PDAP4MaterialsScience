@@ -1,9 +1,9 @@
 {
-    "data_file": "thermal_conductivity_data.csv",
+    "data_file": "raw_data/thermal_conductivity_data.csv",
     "property_key": "log kappa_L",
     "desc_dim": 2,
     "n_sis_select": 10,
-    "max_rung": 3,
+    "max_rung": 1,
     "calc_type": "regression",
     "min_abs_feat_val": 1e-25,
     "max_abs_feat_val": 1e20,
