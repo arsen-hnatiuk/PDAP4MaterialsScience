@@ -10,13 +10,10 @@ logging.basicConfig(
 
 
 class SISSO:
-    def __init__(self, K: np.ndarray, target: np.ndarray) -> None:
-        self.K_norms = np.linalg.norm(K, axis=0)
+    def __init__(self, K_transpose: np.ndarray, target: np.ndarray) -> None:
+        self.K_norms = np.linalg.norm(K_transpose, axis=1)
         self.K_norms[self.K_norms == 0] = 1  # Avoid division by zero
-        self.K_transpose = np.array(
-            [row / norm for row, norm in zip(np.transpose(K), self.K_norms)]
-        )
-        self.K = np.transpose(self.K_transpose)
+        self.K = np.transpose(np.divide(K_transpose, self.K_norms.reshape(-1, 1)))
         self.target = target
 
     def fit(
@@ -37,12 +34,12 @@ class SISSO:
             try:
                 correlations = np.maximum(
                     *[
-                        np.absolute(np.matmul(self.K_transpose, residual))
+                        np.absolute(np.matmul(self.K.T, residual))
                         for residual in residuals
                     ]
                 )
             except TypeError:
-                correlations = np.absolute(np.matmul(self.K_transpose, residuals[0]))
+                correlations = np.absolute(np.matmul(self.K.T, residuals[0]))
             sorted_correlations = np.flip(np.argsort(correlations))
             active_set = np.concatenate(
                 (active_set, sorted_correlations[:sis_subspace_size])

@@ -1,9 +1,9 @@
 {
-    "data_file": "raw_data/Perovskites_Botti_10k_features_cleaned.csv",
+    "data_file": "raw_data/perovskites_2k.csv",
     "property_key": "band_gap",
     "desc_dim": 2,
     "n_sis_select": 10,
-    "max_rung": 1,
+    "max_rung": 2,
     "calc_type": "regression",
     "min_abs_feat_val": 1e-25,
     "max_abs_feat_val": 1e20,
