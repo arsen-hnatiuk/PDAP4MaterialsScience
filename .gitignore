@@ -3,3 +3,6 @@ __pycache__
 *.pkl
 *.db
 sissopp
+lattice_rung*
+feature_space*
+models*
