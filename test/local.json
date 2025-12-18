@@ -1,0 +1,33 @@
+{
+    "data_file": "lattice_full_rung_2/pdap_features_fold_5.csv",
+    "property_key": "lattice_constant",
+    "desc_dim": 5,
+    "n_sis_select": 50,
+    "max_rung": 2,
+    "n_rung_store": 1,
+    "n_rung_generate": 0,
+    "calc_type": "regression",
+    "min_abs_feat_val": 0.001,
+    "max_abs_feat_val": 100000.0,
+    "n_residual": 10,
+    "n_models_store": 1,
+    "leave_out_frac": 0.0,
+    "leave_out_inds": [],
+    "opset": [
+        "add",
+        "sub",
+        "abs_diff",
+        "mult",
+        "div",
+        "inv",
+        "exp",
+        "sq",
+        "cb",
+        "sqrt",
+        "cbrt",
+        "log",
+        "abs",
+        "six_pow",
+        "neg_exp"
+    ]
+}

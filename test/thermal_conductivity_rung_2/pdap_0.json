@@ -1,0 +1,47 @@
+{
+    "cv_means": [
+        0.48414449099203116,
+        0.3546383761767191,
+        0.288879968772076,
+        0.3222973005236574,
+        0.2899729610871403
+    ],
+    "cv_stds": [
+        0.15931988777472397,
+        0.15168440242308742,
+        0.0563927068423165,
+        0.02845134085336555,
+        0.05044401414085295
+    ],
+    "model_features": [
+        "(cbrt(sigma_os) - (sigma_os + sigma))",
+        "((sigma^3) - (|sigma_os - sigma|))",
+        "((m_avg * omega_Gamma_max) / (rho * L_min_prim))",
+        "((L_max_prim^2) / (V_m * L_min_prim))",
+        "((V_m * omega_Gamma_max) / (n_atoms_prim^6))"
+    ],
+    "model_coefs": [
+        3.9510440302849923,
+        -5.395364077942855,
+        0.010236346766230482,
+        2.8991298061435042,
+        0.07195224005337236
+    ],
+    "model_constant": -0.2964748101243028,
+    "expressions": [
+        "(|(Theta_D_infty * sigma_os) - (Theta_D_infty - Theta_p)|)",
+        "((1.0 / m_avg) - (sigma / mu))",
+        "((model - feature_0) - (|feature_0 - sigma|))",
+        "((feature_4 * feature_0) / ln(model))",
+        "((|feature_1 - feature_0|) / (feature_1 + feature_0))"
+    ],
+    "coefficients": [
+        0.002121336324063892,
+        3.5516707462794432,
+        0.7722958079678454,
+        0.02579689071123416,
+        0.03165120247274179
+    ],
+    "constant": 0.31312321377097657,
+    "rmse_test": 0.14263592561798524
+}

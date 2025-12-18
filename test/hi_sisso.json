@@ -1,0 +1,31 @@
+{
+    "data_file": "raw_data/hi_sisso/clean_bulk_modulus.csv",
+    "property_key": "target",
+    "desc_dim": 5,
+    "n_sis_select": 50,
+    "max_rung": 2,
+    "calc_type": "regression",
+    "min_abs_feat_val": 1e-3,
+    "max_abs_feat_val": 1e5,
+    "n_residual": 10,
+    "n_models_store": 1,
+    "leave_out_frac": 0.0,
+    "leave_out_inds": [],
+    "opset": [
+        "add",
+        "sub",
+        "abs_diff",
+        "mult",
+        "div",
+        "inv",
+        "exp",
+        "sq",
+        "cb",
+        "sqrt",
+        "cbrt",
+        "log",
+        "abs",
+        "six_pow",
+        "neg_exp"
+    ]
+}

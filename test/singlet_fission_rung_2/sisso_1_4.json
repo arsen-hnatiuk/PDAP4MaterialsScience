@@ -1,0 +1,72 @@
+{
+    "dim_1": {
+        "expressions": [
+            "((RhoC * ETC) * (EAS - DFS))"
+        ],
+        "coefficients": [
+            -0.4141682167450754
+        ],
+        "constant": 0.5455166101205535,
+        "rmse_val": 0.27005576861171643
+    },
+    "dim_2": {
+        "expressions": [
+            "(|(IPS^3) - (AtomNumC * GapC)|)",
+            "((RhoC * ETC) * (EAS - DFS))"
+        ],
+        "coefficients": [
+            -0.0004941286155495399,
+            -0.3978587492139725
+        ],
+        "constant": 0.5497667771815683,
+        "rmse_val": 0.2815319499970454
+    },
+    "dim_3": {
+        "expressions": [
+            "((VBdispC^2) / (EpsilonC - GapS))",
+            "(|(IPS^3) - (AtomNumC * GapS)|)",
+            "((RhoC * ETC) * (EAS - DFS))"
+        ],
+        "coefficients": [
+            -0.6961046562895001,
+            -0.0004793966115155091,
+            -0.3971802189008709
+        ],
+        "constant": 0.5770143156469407,
+        "rmse_val": 0.36103347748035025
+    },
+    "dim_4": {
+        "expressions": [
+            "(|(exp(-1.0 * EpsilonC)) - (RhoC * Hab)|)",
+            "((CBdispC * VBdispC) / (EpsilonC - GapS))",
+            "(|(AtomNumC * GapS) - (PolarTensorS / EpsilonC)|)",
+            "((ETS / IPS) * (EAS - DFS))"
+        ],
+        "coefficients": [
+            7.009735533671246,
+            -0.8006972169649618,
+            -0.0004656808352209705,
+            -2.163622834617034
+        ],
+        "constant": 0.5354060402494992,
+        "rmse_val": 0.24752880910961036
+    },
+    "dim_5": {
+        "expressions": [
+            "(|(Hab / IPS) - (EAS / MolWtS)|)",
+            "(|(exp(-1.0 * EpsilonC)) - (RhoC * Hab)|)",
+            "((CBdispC * VBdispC) / (EpsilonC - GapS))",
+            "(|(AtomNumC * GapS) - (PolarTensorS / EpsilonC)|)",
+            "((ETS / IPS) * (EAS - DFS))"
+        ],
+        "coefficients": [
+            -25.63535984625074,
+            7.838703683044331,
+            -0.8410834737504158,
+            -0.0005178728026107825,
+            -2.144381389625738
+        ],
+        "constant": 0.5714730438902661,
+        "rmse_val": 0.25365866834017137
+    }
+}
