@@ -252,9 +252,12 @@ def main():
                 logging.info(f"alpha: {alpha}")
                 exp_pdap = PDAP(K_transpose=inner_features, target=inner_y, alpha=alpha)
                 u, c = exp_pdap.solve(tol=1e-10, u_0=u, c_0=c)
-                constant = c
-                positions = u.support.flatten()
-                selected_coefficients = u.coefficients
+                positions, solution = sparsify_pdap(u, len(u.coefficients), inner_features, inner_y)
+                constant = solution[-1]
+                selected_coefficients = solution[:-1]
+                # constant = c
+                # positions = u.support.flatten()
+                # selected_coefficients = u.coefficients
                 if len(positions):
                     selected_expressions = initial_expressions[positions]
                     preds_val = np.dot(validation_features[positions, :].T, selected_coefficients) + constant
@@ -378,9 +381,12 @@ def main():
         # Initial training to determine best features and model
         exp_pdap = PDAP(K_transpose=train_features, target=y, alpha=best_alpha)
         u, c = exp_pdap.solve(tol=1e-10)
-        added_constant = c
-        added_coefs = u.coefficients
-        positions = u.support.flatten()
+        positions, solution = sparsify_pdap(u, len(u.coefficients), inner_features, inner_y)
+        added_constant = solution[-1]
+        added_coefs = solution[:-1]
+        # added_constant = c
+        # added_coefs = u.coefficients
+        # positions = u.support.flatten()
         added_features = []
         for i, position in enumerate(positions):
             expression = initial_expressions[position]
@@ -405,9 +411,12 @@ def main():
         pdap_test_features = pdap_features[:, test_indices]
         exp_pdap = PDAP(K_transpose=pdap_train_features, target=y, alpha=best_alpha)
         u, c = exp_pdap.solve(tol=1e-10)
-        constant = c
-        selected_coefficients = u.coefficients
-        positions = u.support.flatten()
+        positions, solution = sparsify_pdap(u, len(u.coefficients), inner_features, inner_y)
+        constant = solution[-1]
+        selected_coefficients = solution[:-1]
+        # constant = c
+        # selected_coefficients = u.coefficients
+        # positions = u.support.flatten()
         selected_expressions = pdap_expressions[positions]
         preds_test = np.dot(pdap_test_features[positions, :].T, selected_coefficients) + constant
         rmse_test = root_mean_squared_error(test_y, preds_test)
