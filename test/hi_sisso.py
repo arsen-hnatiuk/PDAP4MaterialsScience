@@ -383,7 +383,7 @@ def main():
         # Initial training to determine best features and model
         exp_pdap = PDAP(K_transpose=train_features, target=y, alpha=best_alpha)
         u, c = exp_pdap.solve(tol=1e-10)
-        positions, solution = sparsify_pdap(u, len(u.coefficients), inner_features, inner_y)
+        positions, solution = sparsify_pdap(u, len(u.coefficients), train_features, y)
         added_constant = solution[-1]
         added_coefs = solution[:-1]
         # added_constant = c
@@ -413,7 +413,7 @@ def main():
         pdap_test_features = pdap_features[:, test_indices]
         exp_pdap = PDAP(K_transpose=pdap_train_features, target=y, alpha=best_alpha)
         u, c = exp_pdap.solve(tol=1e-10)
-        positions, solution = sparsify_pdap(u, len(u.coefficients), inner_features, inner_y)
+        positions, solution = sparsify_pdap(u, len(u.coefficients), pdap_train_features, y)
         constant = solution[-1]
         selected_coefficients = solution[:-1]
         # constant = c
