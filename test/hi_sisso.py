@@ -251,7 +251,7 @@ def main():
             for i, alpha in enumerate(alphas[::-1]):
                 logging.info(f"alpha: {alpha}")
                 exp_pdap = PDAP(K_transpose=inner_features, target=inner_y, alpha=alpha)
-                u, c = exp_pdap.solve(tol=1e-10, u, c)
+                u, c = exp_pdap.solve(tol=1e-10, u_0=u, c_0=c)
                 constant = c
                 positions = u.support.flatten()
                 selected_coefficients = u.coefficients
