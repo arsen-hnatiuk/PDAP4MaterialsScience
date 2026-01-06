@@ -23,6 +23,7 @@ lib_path = os.path.abspath(os.path.join('../src/lib'))
 if lib_path not in sys.path:
     sys.path.append(lib_path)
 from lib.pdap import PDAP
+from lib.measure import Measure
 from sisso import SISSO
 
 # Constants
@@ -245,10 +246,12 @@ def main():
             t = time.time()
             report = {}
             local_pdap_rmse = []
-            for i, alpha in enumerate(alphas):
+            u = Measure()
+            c = 0
+            for i, alpha in enumerate(alphas[::-1]):
                 logging.info(f"alpha: {alpha}")
                 exp_pdap = PDAP(K_transpose=inner_features, target=inner_y, alpha=alpha)
-                u, c = exp_pdap.solve(tol=1e-10)
+                u, c = exp_pdap.solve(tol=1e-10, u, c)
                 constant = c
                 positions = u.support.flatten()
                 selected_coefficients = u.coefficients
@@ -268,7 +271,7 @@ def main():
                     "rmse_val": rmse_val
                 }
                 del exp_pdap
-            pdap_rmses.append(local_pdap_rmse)
+            pdap_rmses.append(local_pdap_rmse[::-1])
             logging.info(f"PDAP: {local_pdap_rmse}")
             with open(f"{path}/pdap_{fold}_{iteration}.json",'w') as outfile:
                 json.dump(report, outfile, indent=4)
@@ -368,7 +371,7 @@ def main():
         logging.info(f"PDAP std RMSEs: {pdap_std_rmses}")
         initial_alpha_pos = np.argmin(pdap_mean_rmses)
         cv_value_to_beat = pdap_mean_rmses[initial_alpha_pos]+pdap_std_rmses[initial_alpha_pos] # CV+1SD
-        best_alpha_pos = np.argmax(pdap_mean_rmses > cv_value_to_beat) #  np.argmin(pdap_mean_rmses + pdap_std_rmses)
+        best_alpha_pos = np.argwhere(pdap_mean_rmses < cv_value_to_beat).flatten()[-1] #  np.argmin(pdap_mean_rmses + pdap_std_rmses)
         best_alpha = alphas[best_alpha_pos]
         logging.info(f"Best alpha: {best_alpha} with RMSE {pdap_mean_rmses[best_alpha_pos]:.4f} +/- {pdap_std_rmses[best_alpha_pos]:.4f}")
         
@@ -400,7 +403,7 @@ def main():
         pdap_expressions, pdap_units, pdap_features = generate_features(pdap_df_path)
         pdap_train_features = pdap_features[:, train_indices]
         pdap_test_features = pdap_features[:, test_indices]
-        exp_pdap = PDAP(K_transpose=train_features, target=y, alpha=best_alpha)
+        exp_pdap = PDAP(K_transpose=pdap_train_features, target=y, alpha=best_alpha)
         u, c = exp_pdap.solve(tol=1e-10)
         constant = c
         selected_coefficients = u.coefficients
