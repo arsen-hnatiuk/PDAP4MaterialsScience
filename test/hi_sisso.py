@@ -252,12 +252,14 @@ def main():
                 logging.info(f"alpha: {alpha}")
                 exp_pdap = PDAP(K_transpose=inner_features, target=inner_y, alpha=alpha)
                 u, c = exp_pdap.solve(tol=1e-10, u_0=u, c_0=c)
-                positions, solution = sparsify_pdap(u, len(u.coefficients), inner_features, inner_y)
-                constant = solution[-1]
-                selected_coefficients = solution[:-1]
-                # constant = c
-                # positions = u.support.flatten()
-                # selected_coefficients = u.coefficients
+                if len(u.coefficients):
+                    positions, solution = sparsify_pdap(u, len(u.coefficients), inner_features, inner_y)
+                    constant = solution[-1]
+                    selected_coefficients = solution[:-1]
+                else:
+                    constant = c
+                    positions = u.support.flatten()
+                    selected_coefficients = u.coefficients
                 if len(positions):
                     selected_expressions = initial_expressions[positions]
                     preds_val = np.dot(validation_features[positions, :].T, selected_coefficients) + constant
