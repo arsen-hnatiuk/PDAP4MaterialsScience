@@ -32,7 +32,7 @@ from sisso import SISSO
 rung = 2
 max_dim = 5
 max_dim_pdap = 5
-alphas = np.logspace(-3, -2, 25).tolist()
+alphas = np.logspace(-3, -2, 20).tolist()
 n_sis = 50
 n_res = 10
 alpha = 5e-2
@@ -310,7 +310,7 @@ def main():
                 }
                 del exp_pdap
             pdap_rmses.append(local_pdap_rmse[::-1])
-            logging.info(f"PDAP: {local_pdap_rmse}")
+            logging.info(f"PDAP: {local_pdap_rmse[::-1]}")
             with open(f"{path}/pdap_{fold}_{iteration}.json", "w") as outfile:
                 json.dump(report, outfile, indent=4)
             pdap_time += time.time() - t
@@ -413,17 +413,26 @@ def main():
         cv_value_to_beat = (
             pdap_mean_rmses[initial_alpha_pos] + pdap_std_rmses[initial_alpha_pos]
         )  # CV+1SD
-        best_alpha_pos = np.argwhere(pdap_mean_rmses < cv_value_to_beat).flatten()[
-            -1
-        ]  #  np.argmin(pdap_mean_rmses + pdap_std_rmses)
+        best_alpha_pos = (
+            np.argwhere(pdap_mean_rmses < cv_value_to_beat).flatten()[-1] + 1
+        )  #  np.argmin(pdap_mean_rmses + pdap_std_rmses)
         best_alpha = alphas[best_alpha_pos]
         logging.info(
-            f"Best alpha: {best_alpha} with RMSE {pdap_mean_rmses[best_alpha_pos]:.4f} +/- {pdap_std_rmses[best_alpha_pos]:.4f}"
+            f"Best alpha: {best_alpha} with RMSE {pdap_mean_rmses[best_alpha_pos]:.4f}"
         )
 
         # Initial training to determine best features and model
-        exp_pdap = PDAP(K_transpose=train_features, target=y, alpha=best_alpha)
-        u, c = exp_pdap.solve(tol=1e-10)
+        solution_found = False
+        while not solution_found:
+            exp_pdap = PDAP(K_transpose=train_features, target=y, alpha=best_alpha)
+            u, c = exp_pdap.solve(tol=1e-10)
+            if len(u.coefficients) > 50:
+                logging.info(f"Solution too large at alpha {best_alpha}")
+                best_alpha_pos += 1
+                best_alpha = alphas[best_alpha_pos]
+                del exp_pdap
+            else:
+                solution_found = True
         positions, solution = sparsify_pdap(u, len(u.coefficients), train_features, y)
         added_constant = solution[-1]
         added_coefs = solution[:-1]
