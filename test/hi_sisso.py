@@ -200,7 +200,7 @@ indices_test.append(np.array(indices_test_unseen))
 
 
 def main():
-    sisso_time = 43003.9
+    sisso_time = 44958.68
     pdap_time = 0
     all_sisso_rmses = [
         0.033353294283456514,
@@ -237,36 +237,36 @@ def main():
             validation_features = train_features[:, val_indices]
             validation_y = y[val_indices]
 
-            # # SISSO
-            # t = time.time()
-            # report = {}
-            # inputs, feature_space = get_sisso_inputs(initial_data_path, leave_out_inds=leave_out_idices)
-            # exp_sisso = SISSORegressor(inputs, feature_space)
-            # logging.getLogger().setLevel(logging.CRITICAL) # Supress logging
-            # exp_sisso.fit()
-            # logging.getLogger().setLevel(logging.INFO) # Return logging
-            # local_sisso_rmse = []
-            # for i in range(max_dim):
-            #     model = load_model(f"models/train_dim_{i+1}_model_0.dat")
-            #     coefs = model.coefs[0]
-            #     constant = coefs[-1]
-            #     selected_coefficients = coefs[:-1]
-            #     selected_expressions = np.array([feat.expr for feat in model.feats])
-            #     preds_val = model.eval_many(validation_df.values)
-            #     rmse_val = root_mean_squared_error(validation_y, preds_val)
-            #     local_sisso_rmse.append(rmse_val)
-            #     report[f"dim_{i+1}"] = {
-            #         "expressions": selected_expressions.tolist(),
-            #         "coefficients": selected_coefficients,
-            #         "constant": constant,
-            #         "rmse_val": rmse_val
-            #     }
-            # sisso_rmses.append(local_sisso_rmse)
-            # logging.info(f"SISSO: {local_sisso_rmse}")
-            # with open(f"{path}/sisso_{fold}_{iteration}.json",'w') as outfile:
-            #     json.dump(report, outfile, indent=4)
-            # del exp_sisso, inputs, feature_space
-            # sisso_time += time.time() - t
+            #     # SISSO
+            #     t = time.time()
+            #     report = {}
+            #     inputs, feature_space = get_sisso_inputs(initial_data_path, leave_out_inds=leave_out_idices)
+            #     exp_sisso = SISSORegressor(inputs, feature_space)
+            #     logging.getLogger().setLevel(logging.CRITICAL) # Supress logging
+            #     exp_sisso.fit()
+            #     logging.getLogger().setLevel(logging.INFO) # Return logging
+            #     local_sisso_rmse = []
+            #     for i in range(max_dim):
+            #         model = load_model(f"models/train_dim_{i+1}_model_0.dat")
+            #         coefs = model.coefs[0]
+            #         constant = coefs[-1]
+            #         selected_coefficients = coefs[:-1]
+            #         selected_expressions = np.array([feat.expr for feat in model.feats])
+            #         preds_val = model.eval_many(validation_df.values)
+            #         rmse_val = root_mean_squared_error(validation_y, preds_val)
+            #         local_sisso_rmse.append(rmse_val)
+            #         report[f"dim_{i+1}"] = {
+            #             "expressions": selected_expressions.tolist(),
+            #             "coefficients": selected_coefficients,
+            #             "constant": constant,
+            #             "rmse_val": rmse_val
+            #         }
+            #     sisso_rmses.append(local_sisso_rmse)
+            #     logging.info(f"SISSO: {local_sisso_rmse}")
+            #     with open(f"{path}/sisso_{fold}_{iteration}.json",'w') as outfile:
+            #         json.dump(report, outfile, indent=4)
+            #     del exp_sisso, inputs, feature_space
+            #     sisso_time += time.time() - t
 
             # PDAP
             t = time.time()
@@ -410,9 +410,11 @@ def main():
         pdap_std_rmses = pdap_rmses.std(axis=0)
         logging.info(f"PDAP std RMSEs: {pdap_std_rmses}")
         initial_alpha_pos = np.argmin(pdap_mean_rmses)
-        cv_value_to_beat = (
-            pdap_mean_rmses[initial_alpha_pos] + pdap_std_rmses[initial_alpha_pos]
-        )  # CV+1SD
+        cv_value_to_beat = pdap_mean_rmses[initial_alpha_pos] + pdap_std_rmses[
+            initial_alpha_pos
+        ] / np.sqrt(
+            5
+        )  # CV+1SE
         best_alpha_pos = (
             np.argwhere(pdap_mean_rmses < cv_value_to_beat).flatten()[-1] + 1
         )  #  np.argmin(pdap_mean_rmses + pdap_std_rmses)
@@ -422,17 +424,26 @@ def main():
         )
 
         # Initial training to determine best features and model
-        solution_found = False
-        while not solution_found:
-            exp_pdap = PDAP(K_transpose=train_features, target=y, alpha=best_alpha)
-            u, c = exp_pdap.solve(tol=1e-10)
-            if len(u.coefficients) > 50:
-                logging.info(f"Solution too large at alpha {best_alpha}")
-                best_alpha_pos += 1
-                best_alpha = alphas[best_alpha_pos]
+        u = Measure()
+        c = 0
+        for local_i, alpha in enumerate(alphas[best_alpha_pos:][::-1]):
+            exp_pdap = PDAP(K_transpose=train_features, target=y, alpha=alpha)
+            u, c = exp_pdap.solve(tol=1e-10, u_0=u, c_0=c)
+            if len(u.coefficients) >= 30:
+                break
+            elif local_i != len(alphas[best_alpha_pos:]) - 1:
                 del exp_pdap
-            else:
-                solution_found = True
+        # solution_found = False
+        # while not solution_found:
+        #    exp_pdap = PDAP(K_transpose=train_features, target=y, alpha=best_alpha)
+        #    u, c = exp_pdap.solve(tol=1e-10)
+        #    if len(u.coefficients) > 50:
+        #        logging.info(f"Solution too large at alpha {best_alpha}")
+        #        best_alpha_pos += 1
+        #        best_alpha = alphas[best_alpha_pos]
+        #        del exp_pdap
+        #    else:
+        #        solution_found = True
         positions, solution = sparsify_pdap(u, len(u.coefficients), train_features, y)
         added_constant = solution[-1]
         added_coefs = solution[:-1]
