@@ -36,11 +36,11 @@ alphas = np.logspace(-3, -2, 20).tolist()
 n_sis = 50
 n_res = 10
 alpha = 5e-2
-path = f"lattice_full_rung_{rung}"  # f"bulk_modulus_rung_{rung}"
-property = "lattice_constant"  # "bulk_modulus (eV/AA^3)"
-property_unit = "AA"  # "eV/AA^3"
+path = f"bulk_modulus_full_rung_{rung}"  # f"bulk_modulus_rung_{rung}"
+property = "bulk_modulus"  # "lattice_constant"
+property_unit = "eV/AA^3"  # "AA"
 initial_data_path = (
-    "raw_data/hi_sisso/clean_lattice.csv"  # "raw_data/hi_sisso/clean_bulk_modulus.csv"
+    "raw_data/hi_sisso/clean_bulk_modulus.csv"  # "raw_data/hi_sisso/clean_lattice.csv"
 )
 
 ops = [
@@ -200,16 +200,9 @@ indices_test.append(np.array(indices_test_unseen))
 
 
 def main():
-    sisso_time = 44958.68
+    sisso_time = 0
     pdap_time = 0
-    all_sisso_rmses = [
-        0.033353294283456514,
-        0.0311220438396981,
-        0.03464766872968242,
-        0.038315185953690274,
-        0.034312651187698925,
-        0.12048982697193349,
-    ]
+    all_sisso_rmses = []
     all_pdap_rmses = []
     for fold in range(len(indices_train_out)):
         train_indices = indices_train_out[fold]
@@ -237,36 +230,36 @@ def main():
             validation_features = train_features[:, val_indices]
             validation_y = y[val_indices]
 
-            #     # SISSO
-            #     t = time.time()
-            #     report = {}
-            #     inputs, feature_space = get_sisso_inputs(initial_data_path, leave_out_inds=leave_out_idices)
-            #     exp_sisso = SISSORegressor(inputs, feature_space)
-            #     logging.getLogger().setLevel(logging.CRITICAL) # Supress logging
-            #     exp_sisso.fit()
-            #     logging.getLogger().setLevel(logging.INFO) # Return logging
-            #     local_sisso_rmse = []
-            #     for i in range(max_dim):
-            #         model = load_model(f"models/train_dim_{i+1}_model_0.dat")
-            #         coefs = model.coefs[0]
-            #         constant = coefs[-1]
-            #         selected_coefficients = coefs[:-1]
-            #         selected_expressions = np.array([feat.expr for feat in model.feats])
-            #         preds_val = model.eval_many(validation_df.values)
-            #         rmse_val = root_mean_squared_error(validation_y, preds_val)
-            #         local_sisso_rmse.append(rmse_val)
-            #         report[f"dim_{i+1}"] = {
-            #             "expressions": selected_expressions.tolist(),
-            #             "coefficients": selected_coefficients,
-            #             "constant": constant,
-            #             "rmse_val": rmse_val
-            #         }
-            #     sisso_rmses.append(local_sisso_rmse)
-            #     logging.info(f"SISSO: {local_sisso_rmse}")
-            #     with open(f"{path}/sisso_{fold}_{iteration}.json",'w') as outfile:
-            #         json.dump(report, outfile, indent=4)
-            #     del exp_sisso, inputs, feature_space
-            #     sisso_time += time.time() - t
+            # SISSO
+            t = time.time()
+            report = {}
+            inputs, feature_space = get_sisso_inputs(initial_data_path, leave_out_inds=leave_out_idices)
+            exp_sisso = SISSORegressor(inputs, feature_space)
+            logging.getLogger().setLevel(logging.CRITICAL) # Supress logging
+            exp_sisso.fit()
+            logging.getLogger().setLevel(logging.INFO) # Return logging
+            local_sisso_rmse = []
+            for i in range(max_dim):
+                model = load_model(f"models/train_dim_{i+1}_model_0.dat")
+                coefs = model.coefs[0]
+                constant = coefs[-1]
+                selected_coefficients = coefs[:-1]
+                selected_expressions = np.array([feat.expr for feat in model.feats])
+                preds_val = model.eval_many(validation_df.values)
+                rmse_val = root_mean_squared_error(validation_y, preds_val)
+                local_sisso_rmse.append(rmse_val)
+                report[f"dim_{i+1}"] = {
+                    "expressions": selected_expressions.tolist(),
+                    "coefficients": selected_coefficients,
+                    "constant": constant,
+                    "rmse_val": rmse_val
+                }
+            sisso_rmses.append(local_sisso_rmse)
+            logging.info(f"SISSO: {local_sisso_rmse}")
+            with open(f"{path}/sisso_{fold}_{iteration}.json",'w') as outfile:
+                json.dump(report, outfile, indent=4)
+            del exp_sisso, inputs, feature_space
+            sisso_time += time.time() - t
 
             # PDAP
             t = time.time()
@@ -323,83 +316,83 @@ def main():
         )
         test_y = full_target[test_indices]
 
-        # # SISSO
-        # t = time.time()
-        # sisso_df = df_features_target_units.copy()
-        # sisso_rmses = np.array(sisso_rmses)
-        # sisso_mean_rmses = sisso_rmses.mean(axis=0)
-        # logging.info(f"SISSO mean RMSEs: {sisso_mean_rmses}")
-        # sisso_std_rmses = sisso_rmses.std(axis=0)
-        # logging.info(f"SISSO std RMSEs: {sisso_std_rmses}")
-        # best_dim_sisso = np.argmin(sisso_mean_rmses + sisso_std_rmses) + 1
-        # logging.info(f"Best SISSO dimension: {best_dim_sisso} with RMSE {sisso_mean_rmses[best_dim_sisso-1]:.4f} +/- {sisso_std_rmses[best_dim_sisso-1]:.4f}")
+        # SISSO
+        t = time.time()
+        sisso_df = df_features_target_units.copy()
+        sisso_rmses = np.array(sisso_rmses)
+        sisso_mean_rmses = sisso_rmses.mean(axis=0)
+        logging.info(f"SISSO mean RMSEs: {sisso_mean_rmses}")
+        sisso_std_rmses = sisso_rmses.std(axis=0)
+        logging.info(f"SISSO std RMSEs: {sisso_std_rmses}")
+        best_dim_sisso = np.argmin(sisso_mean_rmses + sisso_std_rmses) + 1
+        logging.info(f"Best SISSO dimension: {best_dim_sisso} with RMSE {sisso_mean_rmses[best_dim_sisso-1]:.4f} +/- {sisso_std_rmses[best_dim_sisso-1]:.4f}")
 
-        # # Initial training to determine best features and model
-        # inputs, feature_space = get_sisso_inputs(initial_data_path, dim=best_dim_sisso, leave_out_inds=test_indices)
-        # exp_sisso = SISSORegressor(inputs, feature_space)
-        # logging.getLogger().setLevel(logging.CRITICAL) # Supress logging
-        # exp_sisso.fit()
-        # logging.getLogger().setLevel(logging.INFO) # Return logging
-        # model = load_model(f"models/train_dim_{best_dim_sisso}_model_0.dat")
-        # model_test = load_model(f"models/train_dim_{best_dim_sisso}_model_0.dat", f"models/test_dim_{best_dim_sisso}_model_0.dat")
-        # added_constant = model.coefs[0][-1]
-        # added_coefs = model.coefs[0][:-1]
-        # added_features = []
-        # for i, feat in enumerate(model_test.feats):
-        #     expression = feat.expr
-        #     added_features.append(expression)
-        #     try:
-        #         vals = initial_df[expression].values
-        #     except KeyError:
-        #         vals = np.zeros(len(initial_features[0]))
-        #         vals[train_indices] = feat.value
-        #         vals[test_indices] = feat.test_value
-        #     if str(feat.unit) == "Unitless":
-        #         sisso_df[f"feature_{i}"] = vals
-        #     else:
-        #         sisso_df[f"feature_{i} ({feat.unit})"] = vals
-        # model_feature = model.eval_many(df_features.values)
-        # if property_unit == "Unitless":
-        #     sisso_df[f"model"] = model_feature
-        # else:
-        #     sisso_df[f"model ({property_unit})"] = model_feature
-        # sisso_df_train = sisso_df.iloc[train_indices]
-        # sisso_df_test = strip_units(sisso_df.iloc[test_indices])
-        # sisso_df_test.drop(columns=[property], inplace=True)
-        # sisso_df_path = f"{path}/sisso_features_fold_{fold}.csv"
-        # sisso_df_train.to_csv(sisso_df_path)
-        # del exp_sisso, sisso_df, inputs, feature_space
+        # Initial training to determine best features and model
+        inputs, feature_space = get_sisso_inputs(initial_data_path, dim=best_dim_sisso, leave_out_inds=test_indices)
+        exp_sisso = SISSORegressor(inputs, feature_space)
+        logging.getLogger().setLevel(logging.CRITICAL) # Supress logging
+        exp_sisso.fit()
+        logging.getLogger().setLevel(logging.INFO) # Return logging
+        model = load_model(f"models/train_dim_{best_dim_sisso}_model_0.dat")
+        model_test = load_model(f"models/train_dim_{best_dim_sisso}_model_0.dat", f"models/test_dim_{best_dim_sisso}_model_0.dat")
+        added_constant = model.coefs[0][-1]
+        added_coefs = model.coefs[0][:-1]
+        added_features = []
+        for i, feat in enumerate(model_test.feats):
+            expression = feat.expr
+            added_features.append(expression)
+            try:
+                vals = initial_df[expression].values
+            except KeyError:
+                vals = np.zeros(len(initial_features[0]))
+                vals[train_indices] = feat.value
+                vals[test_indices] = feat.test_value
+            if str(feat.unit) == "Unitless":
+                sisso_df[f"feature_{i}"] = vals
+            else:
+                sisso_df[f"feature_{i} ({feat.unit})"] = vals
+        model_feature = model.eval_many(df_features.values)
+        if property_unit == "Unitless":
+            sisso_df[f"model"] = model_feature
+        else:
+            sisso_df[f"model ({property_unit})"] = model_feature
+        sisso_df_train = sisso_df.iloc[train_indices]
+        sisso_df_test = strip_units(sisso_df.iloc[test_indices])
+        sisso_df_test.drop(columns=[property], inplace=True)
+        sisso_df_path = f"{path}/sisso_features_fold_{fold}.csv"
+        sisso_df_train.to_csv(sisso_df_path)
+        del exp_sisso, sisso_df, inputs, feature_space
 
-        # # Second training on extended feature set for testing
-        # inputs, feature_space = get_sisso_inputs(sisso_df_path, dim=best_dim_sisso)
-        # exp_sisso = SISSORegressor(inputs, feature_space)
-        # logging.getLogger().setLevel(logging.CRITICAL) # Supress logging
-        # exp_sisso.fit()
-        # logging.getLogger().setLevel(logging.INFO) # Return logging
-        # model = load_model(f"models/train_dim_{best_dim_sisso}_model_0.dat")
-        # coefs = model.coefs[0]
-        # constant = coefs[-1]
-        # selected_coefficients = coefs[:-1]
-        # selected_expressions = np.array([feat.expr for feat in model.feats])
-        # preds_test = model.eval_many(sisso_df_test.values)
-        # rmse_test = root_mean_squared_error(test_y, preds_test)
-        # logging.info(f"SISSO test RMSE: {rmse_test}")
-        # all_sisso_rmses.append(rmse_test)
-        # report = {
-        #     "cv_means": sisso_mean_rmses.tolist(),
-        #     "cv_stds": sisso_std_rmses.tolist(),
-        #     "model_features": added_features,
-        #     "model_coefs": added_coefs,
-        #     "model_constant": added_constant,
-        #     "expressions": selected_expressions.tolist(),
-        #     "coefficients": selected_coefficients,
-        #     "constant": constant,
-        #     "rmse_test": rmse_test
-        # }
-        # with open(f"{path}/sisso_{fold}.json",'w') as outfile:
-        #     json.dump(report, outfile, indent=4)
-        # del exp_sisso, inputs, feature_space, sisso_df_train, sisso_df_test
-        # sisso_time += time.time() - t
+        # Second training on extended feature set for testing
+        inputs, feature_space = get_sisso_inputs(sisso_df_path, dim=best_dim_sisso)
+        exp_sisso = SISSORegressor(inputs, feature_space)
+        logging.getLogger().setLevel(logging.CRITICAL) # Supress logging
+        exp_sisso.fit()
+        logging.getLogger().setLevel(logging.INFO) # Return logging
+        model = load_model(f"models/train_dim_{best_dim_sisso}_model_0.dat")
+        coefs = model.coefs[0]
+        constant = coefs[-1]
+        selected_coefficients = coefs[:-1]
+        selected_expressions = np.array([feat.expr for feat in model.feats])
+        preds_test = model.eval_many(sisso_df_test.values)
+        rmse_test = root_mean_squared_error(test_y, preds_test)
+        logging.info(f"SISSO test RMSE: {rmse_test}")
+        all_sisso_rmses.append(rmse_test)
+        report = {
+            "cv_means": sisso_mean_rmses.tolist(),
+            "cv_stds": sisso_std_rmses.tolist(),
+            "model_features": added_features,
+            "model_coefs": added_coefs,
+            "model_constant": added_constant,
+            "expressions": selected_expressions.tolist(),
+            "coefficients": selected_coefficients,
+            "constant": constant,
+            "rmse_test": rmse_test
+        }
+        with open(f"{path}/sisso_{fold}.json",'w') as outfile:
+            json.dump(report, outfile, indent=4)
+        del exp_sisso, inputs, feature_space, sisso_df_train, sisso_df_test
+        sisso_time += time.time() - t
 
         # PDAP
         t = time.time()
