@@ -33,14 +33,14 @@ from sisso import SISSO
 rung = 2
 max_dim = 5
 max_dim_pdap = 5
-alphas = np.logspace(-2, -1, 25).tolist()
+alphas = np.logspace(-2, -0, 25).tolist()
 n_sis = 50
 n_res = 10
 alpha = 5e-2
-path = f"singlet_fission_full_rung_{rung}"  # f"bulk_modulus_rung_{rung}"
-property = "SF Driving Force"  # "lattice_constant"
+path = f"thermal_conductivity_full_rung_{rung}"  # f"bulk_modulus_rung_{rung}"
+property = "log kappa_L"  # "lattice_constant"
 property_unit = "Unitless"  # "AA","eV/AA^3"
-initial_data_path = "raw_data/singlet_fission/singlet_fission_clean.csv"  # "raw_data/hi_sisso/clean_lattice.csv"
+initial_data_path = "raw_data/thermal_conductivity/thermal_conductivity_data.csv"  # "raw_data/hi_sisso/clean_lattice.csv"
 
 ops = [
     "add",
@@ -195,14 +195,14 @@ for train_index, test_index in kf_in.split(
 
 
 def main():
-    sisso_time = 14596.379942655563
+    sisso_time = 14564.194780826569
     pdap_time = 0
     all_sisso_rmses = [
-        0.22154660114176714,
-        0.2763958847278467,
-        0.306252166745608,
-        0.25346796163600593,
-        0.24764555535545868,
+        0.12315883924699535,
+        0.6531752138168447,
+        0.14818419934612298,
+        0.3406894548559998,
+        0.3105953431877676,
     ]
     all_pdap_rmses = []
     for fold in range(len(indices_train_out)):
@@ -445,9 +445,16 @@ def main():
         #        del exp_pdap
         #    else:
         #        solution_found = True
-        positions, solution = sparsify_pdap(u, len(u.coefficients), train_features, y)
-        added_constant = solution[-1]
-        added_coefs = solution[:-1]
+        if len(u.coefficients):
+            positions, solution = sparsify_pdap(
+                u, len(u.coefficients), train_features, y
+            )
+            added_constant = solution[-1]
+            added_coefs = solution[:-1]
+        else:
+            positions = np.array([])
+            added_constant = c
+            added_coefs = np.array([])
         # added_constant = c
         # added_coefs = u.coefficients
         # positions = u.support.flatten()
@@ -460,9 +467,12 @@ def main():
                 pdap_df[f"feature_{i}"] = initial_features[position, :]
             else:
                 pdap_df[f"feature_{i} ({unit})"] = initial_features[position, :]
-        model_feature = (
-            np.dot(initial_features[positions, :].T, added_coefs) + added_constant
-        )
+        if len(positions):
+            model_feature = (
+                np.dot(initial_features[positions, :].T, added_coefs) + added_constant
+            )
+        else:
+            model_feature = added_constant
         if property_unit == "Unitless":
             pdap_df[f"model"] = model_feature
         else:
@@ -477,18 +487,27 @@ def main():
         pdap_test_features = pdap_features[:, test_indices]
         exp_pdap = PDAP(K_transpose=pdap_train_features, target=y, alpha=best_alpha)
         u, c = exp_pdap.solve(tol=1e-10)
-        positions, solution = sparsify_pdap(
-            u, len(u.coefficients), pdap_train_features, y
-        )
-        constant = solution[-1]
-        selected_coefficients = solution[:-1]
+        if len(u.coefficients):
+            positions, solution = sparsify_pdap(
+                u, len(u.coefficients), pdap_train_features, y
+            )
+            constant = solution[-1]
+            selected_coefficients = solution[:-1]
+            selected_expressions = pdap_expressions[positions]
+        else:
+            constant = c
+            selected_coefficients = np.array([])
+            selected_expressions = np.array([])
         # constant = c
         # selected_coefficients = u.coefficients
         # positions = u.support.flatten()
-        selected_expressions = pdap_expressions[positions]
-        preds_test = (
-            np.dot(pdap_test_features[positions, :].T, selected_coefficients) + constant
-        )
+        if len(selected_coefficients):
+            preds_test = (
+                np.dot(pdap_test_features[positions, :].T, selected_coefficients)
+                + constant
+            )
+        else:
+            preds_test = constant * np.ones(len(test_y))
         rmse_test = root_mean_squared_error(test_y, preds_test)
         logging.info(f"PDAP test RMSE: {rmse_test}")
         all_pdap_rmses.append(rmse_test)
