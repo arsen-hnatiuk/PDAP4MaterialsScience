@@ -1,6 +1,6 @@
 {
-    "data_file": "lattice_full_rung_2/pdap_features_fold_5.csv",
-    "property_key": "lattice_constant",
+    "data_file": "raw_data/singlet_fission/singlet_fission_clean.csv",
+    "property_key": "SF Driving Force",
     "desc_dim": 5,
     "n_sis_select": 50,
     "max_rung": 2,
