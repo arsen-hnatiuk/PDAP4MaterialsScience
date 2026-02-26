@@ -1,0 +1,1394 @@
+{
+    "0": {
+        "alpha": 0.31622776601683794,
+        "expressions": [
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(cbrt(GapS) + (RhoC * DFS))"
+        ],
+        "coefficients": [
+            0.8522849415266891,
+            0.4201113665785597
+        ],
+        "constant": -1.281530966563655,
+        "rmse_val": 0.2438974921881901
+    },
+    "1": {
+        "alpha": 0.3017114810529294,
+        "expressions": [
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(cbrt(GapS) + (RhoC * DFS))"
+        ],
+        "coefficients": [
+            0.8522849415266891,
+            0.4201113665785597
+        ],
+        "constant": -1.281530966563655,
+        "rmse_val": 0.2438974921881901
+    },
+    "2": {
+        "alpha": 0.2878615592354568,
+        "expressions": [
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(cbrt(GapS) + (RhoC * DFS))"
+        ],
+        "coefficients": [
+            0.8522849415266891,
+            0.4201113665785597
+        ],
+        "constant": -1.281530966563655,
+        "rmse_val": 0.2438974921881901
+    },
+    "3": {
+        "alpha": 0.2746474114816052,
+        "expressions": [
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(cbrt(GapS) + (RhoC * DFS))"
+        ],
+        "coefficients": [
+            0.8522849415266891,
+            0.4201113665785597
+        ],
+        "constant": -1.281530966563655,
+        "rmse_val": 0.2438974921881901
+    },
+    "4": {
+        "alpha": 0.26203985288583487,
+        "expressions": [
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(cbrt(GapS) + (RhoC * DFS))"
+        ],
+        "coefficients": [
+            0.8522849415266891,
+            0.4201113665785597
+        ],
+        "constant": -1.281530966563655,
+        "rmse_val": 0.2438974921881901
+    },
+    "5": {
+        "alpha": 0.25001103826179294,
+        "expressions": [
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(cbrt(GapS) + (RhoC * DFS))"
+        ],
+        "coefficients": [
+            0.8522849415266891,
+            0.4201113665785597
+        ],
+        "constant": -1.281530966563655,
+        "rmse_val": 0.2438974921881901
+    },
+    "6": {
+        "alpha": 0.23853440064314194,
+        "expressions": [
+            "(exp(VBdispC) + (RhoC * DFS))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(cbrt(GapS) + (RhoC * DFS))"
+        ],
+        "coefficients": [
+            0.27571658780514285,
+            0.6895461755134087,
+            0.30327721400544716
+        ],
+        "constant": -1.2431258731133825,
+        "rmse_val": 0.24811914626185227
+    },
+    "7": {
+        "alpha": 0.22758459260747882,
+        "expressions": [
+            "(exp(VBdispC) + (RhoC * DFS))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(cbrt(GapS) + (RhoC * DFS))",
+            "(sqrt(GapS) + (DFS + VBdispC))"
+        ],
+        "coefficients": [
+            0.18554253756944492,
+            0.6413776514275874,
+            0.3806889692638552,
+            0.10487063127620692
+        ],
+        "constant": -1.2382905199008263,
+        "rmse_val": 0.2476151835569743
+    },
+    "8": {
+        "alpha": 0.2171374302937518,
+        "expressions": [
+            "(exp(VBdispC) + (RhoC * DFS))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(cbrt(GapS) + (RhoC * DFS))",
+            "(sqrt(GapS) + (DFS + VBdispC))"
+        ],
+        "coefficients": [
+            0.18554253756944492,
+            0.6413776514275874,
+            0.3806889692638552,
+            0.10487063127620692
+        ],
+        "constant": -1.2382905199008263,
+        "rmse_val": 0.2476151835569743
+    },
+    "9": {
+        "alpha": 0.2071698399895307,
+        "expressions": [
+            "(exp(VBdispC) + (RhoC * DFS))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(cbrt(GapS) + (RhoC * DFS))",
+            "(sqrt(GapS) + (DFS + VBdispC))"
+        ],
+        "coefficients": [
+            0.18554253756944492,
+            0.6413776514275874,
+            0.3806889692638552,
+            0.10487063127620692
+        ],
+        "constant": -1.2382905199008263,
+        "rmse_val": 0.2476151835569743
+    },
+    "10": {
+        "alpha": 0.19765980717016332,
+        "expressions": [
+            "(exp(VBdispC) + (RhoC * DFS))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(cbrt(GapS) + (RhoC * DFS))",
+            "(sqrt(GapS) + (DFS + VBdispC))"
+        ],
+        "coefficients": [
+            0.18554253756944492,
+            0.6413776514275874,
+            0.3806889692638552,
+            0.10487063127620692
+        ],
+        "constant": -1.2382905199008263,
+        "rmse_val": 0.2476151835569743
+    },
+    "11": {
+        "alpha": 0.18858632787726498,
+        "expressions": [
+            "(exp(VBdispC) + (RhoC * DFS))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(cbrt(GapS) + (RhoC * DFS))",
+            "(sqrt(GapS) + (DFS + VBdispC))"
+        ],
+        "coefficients": [
+            0.18554253756944492,
+            0.6413776514275874,
+            0.3806889692638552,
+            0.10487063127620692
+        ],
+        "constant": -1.2382905199008263,
+        "rmse_val": 0.2476151835569743
+    },
+    "12": {
+        "alpha": 0.17992936232915527,
+        "expressions": [
+            "(exp(VBdispC) + (RhoC * DFS))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(cbrt(GapS) + (RhoC * DFS))",
+            "(sqrt(GapS) + (DFS + VBdispC))"
+        ],
+        "coefficients": [
+            0.18554253756944492,
+            0.6413776514275874,
+            0.3806889692638552,
+            0.10487063127620692
+        ],
+        "constant": -1.2382905199008263,
+        "rmse_val": 0.2476151835569743
+    },
+    "13": {
+        "alpha": 0.17166979066078603,
+        "expressions": [
+            "(exp(VBdispC) + (RhoC * DFS))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(cbrt(GapS) + (RhoC * DFS))",
+            "(sqrt(GapS) + (DFS + VBdispC))"
+        ],
+        "coefficients": [
+            0.18554253756944492,
+            0.6413776514275874,
+            0.3806889692638552,
+            0.10487063127620692
+        ],
+        "constant": -1.2382905199008263,
+        "rmse_val": 0.2476151835569743
+    },
+    "14": {
+        "alpha": 0.16378937069540636,
+        "expressions": [
+            "(exp(VBdispC) + (RhoC * DFS))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(cbrt(GapS) + (RhoC * DFS))",
+            "(sqrt(GapS) + (DFS + VBdispC))",
+            "(cbrt(EAS) * (EAS + DFS))"
+        ],
+        "coefficients": [
+            -0.12687693044696569,
+            0.49951169547047086,
+            0.5313475404400343,
+            0.3092193244996201,
+            0.11511324167569184
+        ],
+        "constant": -1.216909165028669,
+        "rmse_val": 0.25598872424402136
+    },
+    "15": {
+        "alpha": 0.1562706976546995,
+        "expressions": [
+            "(exp(VBdispC) + (RhoC * DFS))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(cbrt(GapS) + (RhoC * DFS))",
+            "(sqrt(GapS) + (DFS + VBdispC))",
+            "(cbrt(EAS) * (EAS + DFS))"
+        ],
+        "coefficients": [
+            -0.12687693044696569,
+            0.49951169547047086,
+            0.5313475404400343,
+            0.3092193244996201,
+            0.11511324167569184
+        ],
+        "constant": -1.216909165028669,
+        "rmse_val": 0.25598872424402136
+    },
+    "16": {
+        "alpha": 0.1490971657184064,
+        "expressions": [
+            "(exp(VBdispC) + (RhoC * DFS))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(cbrt(GapS) + (RhoC * DFS))",
+            "(sqrt(GapS) + (DFS + VBdispC))",
+            "(cbrt(EAS) * (EAS + DFS))",
+            "((EpsilonC + DFC) + (EAS * DFS))"
+        ],
+        "coefficients": [
+            -0.02104184604311048,
+            0.6092705445743526,
+            0.44924052988470425,
+            0.05672406657507591,
+            0.061546667992177756,
+            0.0951053329692871
+        ],
+        "constant": -1.2316044145487144,
+        "rmse_val": 0.2518849968594677
+    },
+    "17": {
+        "alpha": 0.14225293134853695,
+        "expressions": [
+            "(exp(VBdispC) + (RhoC * DFS))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(cbrt(GapS) + (RhoC * DFS))",
+            "(sqrt(GapS) + (DFS + VBdispC))",
+            "(cbrt(EAS) * (EAS + DFS))",
+            "((EpsilonC + DFC) + (EAS * DFS))"
+        ],
+        "coefficients": [
+            -0.02104184604311048,
+            0.6092705445743526,
+            0.44924052988470425,
+            0.05672406657507591,
+            0.061546667992177756,
+            0.0951053329692871
+        ],
+        "constant": -1.2316044145487144,
+        "rmse_val": 0.2518849968594677
+    },
+    "18": {
+        "alpha": 0.13572287829716534,
+        "expressions": [
+            "((DFS / IPS) + (RhoC / EpsilonC))",
+            "(exp(VBdispC) + (RhoC * DFS))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(cbrt(GapS) + (RhoC * DFS))",
+            "(sqrt(GapS) + (DFS + VBdispC))",
+            "(cbrt(EAS) * (EAS + DFS))",
+            "((EpsilonC + DFC) + (EAS * DFS))"
+        ],
+        "coefficients": [
+            0.744533329231527,
+            -0.03134915836215013,
+            0.4623340238278802,
+            0.48768298070650506,
+            0.08040791790640665,
+            0.05754822334578352,
+            0.10011267631629468
+        ],
+        "constant": -1.2104913914233535,
+        "rmse_val": 0.25369650927078846
+    },
+    "19": {
+        "alpha": 0.1294925842205262,
+        "expressions": [
+            "((DFS / IPS) + (RhoC / EpsilonC))",
+            "(exp(VBdispC) + (RhoC * DFS))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(cbrt(GapS) + (RhoC * DFS))",
+            "(sqrt(GapS) + (DFS + VBdispC))",
+            "(cbrt(EAS) * (EAS + DFS))",
+            "((EpsilonC + DFC) + (EAS * DFS))"
+        ],
+        "coefficients": [
+            0.744533329231527,
+            -0.03134915836215013,
+            0.4623340238278802,
+            0.48768298070650506,
+            0.08040791790640665,
+            0.05754822334578352,
+            0.10011267631629468
+        ],
+        "constant": -1.2104913914233535,
+        "rmse_val": 0.25369650927078846
+    },
+    "20": {
+        "alpha": 0.1235482888256747,
+        "expressions": [
+            "((DFS / IPS) + (RhoC / EpsilonC))",
+            "(exp(VBdispC) + (RhoC * DFS))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(cbrt(GapS) + (RhoC * DFS))",
+            "(sqrt(GapS) + (DFS + VBdispC))",
+            "(cbrt(EAS) * (EAS + DFS))",
+            "((EpsilonC + DFC) + (EAS * DFS))"
+        ],
+        "coefficients": [
+            0.744533329231527,
+            -0.03134915836215013,
+            0.4623340238278802,
+            0.48768298070650506,
+            0.08040791790640665,
+            0.05754822334578352,
+            0.10011267631629468
+        ],
+        "constant": -1.2104913914233535,
+        "rmse_val": 0.25369650927078846
+    },
+    "21": {
+        "alpha": 0.11787686347935872,
+        "expressions": [
+            "((DFS / IPS) + (RhoC / EpsilonC))",
+            "(exp(VBdispC) + (RhoC * DFS))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(cbrt(GapS) + (RhoC * DFS))",
+            "(sqrt(GapS) + (DFS + VBdispC))",
+            "(cbrt(EAS) * (EAS + DFS))",
+            "((EpsilonC + DFC) + (EAS * DFS))"
+        ],
+        "coefficients": [
+            0.744533329231527,
+            -0.03134915836215013,
+            0.4623340238278802,
+            0.48768298070650506,
+            0.08040791790640665,
+            0.05754822334578352,
+            0.10011267631629468
+        ],
+        "constant": -1.2104913914233535,
+        "rmse_val": 0.25369650927078846
+    },
+    "22": {
+        "alpha": 0.11246578221198196,
+        "expressions": [
+            "((DFS / IPS) + (RhoC / EpsilonC))",
+            "(exp(VBdispC) + (RhoC * DFS))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(cbrt(GapS) + (RhoC * DFS))",
+            "(sqrt(GapS) + (DFS + VBdispC))",
+            "(cbrt(EAS) * (EAS + DFS))",
+            "((EpsilonC + DFC) + (EAS * DFS))"
+        ],
+        "coefficients": [
+            0.744533329231527,
+            -0.03134915836215013,
+            0.4623340238278802,
+            0.48768298070650506,
+            0.08040791790640665,
+            0.05754822334578352,
+            0.10011267631629468
+        ],
+        "constant": -1.2104913914233535,
+        "rmse_val": 0.25369650927078846
+    },
+    "23": {
+        "alpha": 0.1073030940526156,
+        "expressions": [
+            "((DFS / IPS) + (RhoC / EpsilonC))",
+            "(exp(VBdispC) + (RhoC * DFS))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(cbrt(GapS) + (RhoC * DFS))",
+            "(sqrt(GapS) + (DFS + VBdispC))",
+            "(cbrt(EAS) * (EAS + DFS))",
+            "((EpsilonC + DFC) + (EAS * DFS))"
+        ],
+        "coefficients": [
+            0.744533329231527,
+            -0.03134915836215013,
+            0.4623340238278802,
+            0.48768298070650506,
+            0.08040791790640665,
+            0.05754822334578352,
+            0.10011267631629468
+        ],
+        "constant": -1.2104913914233535,
+        "rmse_val": 0.25369650927078846
+    },
+    "24": {
+        "alpha": 0.1023773966339585,
+        "expressions": [
+            "((DFS / IPS) + (RhoC / EpsilonC))",
+            "(exp(VBdispC) + (RhoC * DFS))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(cbrt(GapS) + (RhoC * DFS))",
+            "(sqrt(GapS) + (DFS + VBdispC))",
+            "(cbrt(EAS) * (EAS + DFS))",
+            "((EpsilonC + DFC) + (EAS * DFS))"
+        ],
+        "coefficients": [
+            0.744533329231527,
+            -0.03134915836215013,
+            0.4623340238278802,
+            0.48768298070650506,
+            0.08040791790640665,
+            0.05754822334578352,
+            0.10011267631629468
+        ],
+        "constant": -1.2104913914233535,
+        "rmse_val": 0.25369650927078846
+    },
+    "25": {
+        "alpha": 0.09767781100894891,
+        "expressions": [
+            "((DFS / IPS) + (RhoC / EpsilonC))",
+            "(exp(VBdispC) + (RhoC * DFS))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(cbrt(GapS) + (RhoC * DFS))",
+            "(sqrt(GapS) + (DFS + VBdispC))",
+            "(cbrt(EAS) * (EAS + DFS))",
+            "((EAS + DFS) / cbrt(EAS))",
+            "((EpsilonC + DFC) + (EAS * DFS))"
+        ],
+        "coefficients": [
+            2.069312727663895,
+            0.4064948004510856,
+            0.5217427619481283,
+            0.15795773034428434,
+            -0.45038470478401094,
+            -0.15216844474376018,
+            0.09944610394868272,
+            0.17844944073959135
+        ],
+        "constant": -1.1900452117882399,
+        "rmse_val": 0.24773397927986918
+    },
+    "26": {
+        "alpha": 0.09319395762340776,
+        "expressions": [
+            "((DFS / IPS) + (RhoC / EpsilonC))",
+            "(exp(VBdispC) + (RhoC * DFS))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(cbrt(GapS) + (RhoC * DFS))",
+            "(sqrt(GapS) + (DFS + VBdispC))",
+            "((EpsilonC * DFS) - (EAS - IPS))",
+            "(cbrt(EAS) * (EAS + DFS))",
+            "((EAS + DFS) / cbrt(EAS))",
+            "((EpsilonC + DFC) + (EAS * DFS))"
+        ],
+        "coefficients": [
+            1.4231655003435038,
+            0.3542524570761885,
+            0.610612059559132,
+            0.07277822205447738,
+            -0.38494125275994684,
+            0.023227084808045306,
+            -0.13342611840835092,
+            0.09349381587671826,
+            0.16982958122292474
+        ],
+        "constant": -1.207398274714252,
+        "rmse_val": 0.24654444763974181
+    },
+    "27": {
+        "alpha": 0.08891593339164641,
+        "expressions": [
+            "((DFS / IPS) + (RhoC / EpsilonC))",
+            "(exp(VBdispC) + (RhoC * DFS))",
+            "((GapC / DFS) + (|RhoC - ETS|))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(cbrt(GapS) + (RhoC * DFS))",
+            "(sqrt(GapS) + (DFS + VBdispC))",
+            "((EpsilonC * DFS) - (EAS - IPS))",
+            "(cbrt(EAS) * (EAS + DFS))",
+            "((EAS + DFS) / cbrt(EAS))",
+            "((EpsilonC + DFC) + (EAS * DFS))"
+        ],
+        "coefficients": [
+            -1.1468518873585385,
+            0.4749898686602358,
+            -0.3602133017825318,
+            0.6173256662573816,
+            -0.49999092018549474,
+            -0.44771354291770316,
+            0.12436837450332378,
+            -0.1241607292612813,
+            0.08970560724076714,
+            0.1572119192119195
+        ],
+        "constant": -1.2402762004917356,
+        "rmse_val": 0.24529419839789962
+    },
+    "28": {
+        "alpha": 0.0848342898244072,
+        "expressions": [
+            "((DFS / IPS) + (RhoC / EpsilonC))",
+            "(exp(VBdispC) + (RhoC * DFS))",
+            "((GapC / DFS) + (|RhoC - ETS|))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(cbrt(GapS) + (RhoC * DFS))",
+            "((EpsilonC * DFS) - (EAS - IPS))",
+            "(cbrt(EAS) * (EAS + DFS))",
+            "((EAS + DFS) / cbrt(EAS))",
+            "((EpsilonC + DFC) + (EAS * DFS))"
+        ],
+        "coefficients": [
+            -1.5560190123707511,
+            0.10224816040459528,
+            -0.34375230596364975,
+            0.5021092557074286,
+            -0.2724174199106681,
+            0.13898349055224682,
+            -0.07521490210530388,
+            0.07474509178893365,
+            0.13072312862558932
+        ],
+        "constant": -1.2348365742617717,
+        "rmse_val": 0.24693447845034996
+    },
+    "29": {
+        "alpha": 0.08094001216083124,
+        "expressions": [
+            "((DFS / IPS) + (RhoC / EpsilonC))",
+            "(exp(VBdispC) + (RhoC * DFS))",
+            "((GapC / DFS) + (|RhoC - ETS|))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(cbrt(GapS) + (RhoC * DFS))",
+            "((EpsilonC * DFS) - (EAS - IPS))",
+            "(cbrt(EAS) * (EAS + DFS))",
+            "((EAS + DFS) / cbrt(EAS))",
+            "((EpsilonC + DFC) + (EAS * DFS))"
+        ],
+        "coefficients": [
+            -1.5560190123707511,
+            0.10224816040459528,
+            -0.34375230596364975,
+            0.5021092557074286,
+            -0.2724174199106681,
+            0.13898349055224682,
+            -0.07521490210530388,
+            0.07474509178893365,
+            0.13072312862558932
+        ],
+        "constant": -1.2348365742617717,
+        "rmse_val": 0.24693447845034996
+    },
+    "30": {
+        "alpha": 0.07722449945836257,
+        "expressions": [
+            "((DFS / IPS) + (RhoC / EpsilonC))",
+            "(exp(VBdispC) + (RhoC * DFS))",
+            "((GapC / DFS) + (|RhoC - ETS|))",
+            "((GapC / DFS) + (|RhoC - ETC|))",
+            "((DFC^6) * (EAS / VBdispC))",
+            "((DFC^6) * (EAS / CBdispC))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(cbrt(GapS) + (RhoC * DFS))",
+            "((EpsilonC * DFS) - (EAS - IPS))",
+            "((EAS + DFS) / cbrt(EAS))",
+            "((EpsilonC + DFC) + (EAS * DFS))"
+        ],
+        "coefficients": [
+            -3.095858487133475,
+            -0.0755517562120526,
+            0.233868352363057,
+            -0.7054107235090897,
+            -2.1203523262286016e-05,
+            -3.598194405480438e-05,
+            0.32468820231648976,
+            0.07336706455299119,
+            0.20184803878835722,
+            0.050911223558884375,
+            0.07030555177284137
+        ],
+        "constant": -1.2137899670722423,
+        "rmse_val": 0.24823584562201376
+    },
+    "31": {
+        "alpha": 0.07367954559661628,
+        "expressions": [
+            "(exp(VBdispC) + (RhoC * DFS))",
+            "((GapC / DFS) + (|RhoC - ETS|))",
+            "((GapC / DFS) + (|RhoC - ETC|))",
+            "((DFC^6) * (EAS / VBdispC))",
+            "((DFC^6) * (EAS / CBdispC))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(cbrt(GapS) + (RhoC * DFS))",
+            "((EpsilonC * DFS) - (EAS - IPS))",
+            "((EAS + DFS) / cbrt(EAS))",
+            "((EpsilonC + DFC) + (EAS * DFS))"
+        ],
+        "coefficients": [
+            -0.0940294864136986,
+            0.2867984695304292,
+            -0.5840951880974756,
+            -2.2722835045508618e-05,
+            -3.658817119333294e-05,
+            0.015552284319530669,
+            0.4687119661655204,
+            0.11882760031004294,
+            0.05084754649461136,
+            0.07906092752374869
+        ],
+        "constant": -1.1423940031113915,
+        "rmse_val": 0.25246241702321964
+    },
+    "32": {
+        "alpha": 0.07029732115325472,
+        "expressions": [
+            "((IPS + DFS) - (EpsilonC - DFS))",
+            "(exp(VBdispC) + (RhoC * DFS))",
+            "((GapC / DFS) + (|RhoC - ETS|))",
+            "((GapC / DFS) + (|RhoC - ETC|))",
+            "((DFC^6) * (EAS / CBdispC))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(cbrt(GapS) + (RhoC * DFS))",
+            "((EpsilonC * DFS) - (EAS - IPS))",
+            "((EAS + DFS) / cbrt(EAS))",
+            "((ETC^6) * (EAS / VBdispC))",
+            "((EpsilonC + DFC) + (EAS * DFS))"
+        ],
+        "coefficients": [
+            0.1613360749506767,
+            -0.07606972456667897,
+            0.22323402039098858,
+            -0.5469589802770073,
+            -3.049731406805344e-05,
+            -0.26139590529479745,
+            0.6692107115024745,
+            0.03683328266116924,
+            0.0504646090697568,
+            -2.8546441875527282e-05,
+            0.10479670203461793
+        ],
+        "constant": -1.092578722706892,
+        "rmse_val": 0.2540041155709621
+    },
+    "33": {
+        "alpha": 0.06707035611184306,
+        "expressions": [
+            "((IPS + DFS) - (EpsilonC - DFS))",
+            "(exp(VBdispC) + (RhoC * DFS))",
+            "((GapC / DFS) + (|RhoC - ETC|))",
+            "((DFC^6) * (EAS / CBdispC))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(cbrt(GapS) + (RhoC * DFS))",
+            "((EpsilonC * DFS) - (EAS - IPS))",
+            "((EAS + DFS) / cbrt(EAS))",
+            "((ETC^6) * (EAS / VBdispC))",
+            "((EpsilonC + DFC) + (EAS * DFS))"
+        ],
+        "coefficients": [
+            0.17622501951822422,
+            -0.05426486535182933,
+            -0.34183894494807787,
+            -2.6343820945023168e-05,
+            -0.2572757985362745,
+            0.5772677635338201,
+            0.02745092134705958,
+            0.048361044206846095,
+            -3.294598038978634e-05,
+            0.10703359884305395
+        ],
+        "constant": -1.0845956974361681,
+        "rmse_val": 0.25051396891973904
+    },
+    "34": {
+        "alpha": 0.06399152336349263,
+        "expressions": [
+            "((IPS + DFS) - (EpsilonC - DFS))",
+            "(exp(VBdispC) + (RhoC * DFS))",
+            "((GapC / DFS) + (|RhoC - ETC|))",
+            "((DFC^6) * (EAS / CBdispC))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(cbrt(GapS) + (RhoC * DFS))",
+            "((EpsilonC * DFS) - (EAS - IPS))",
+            "((RhoC * DFS) + (1.0 / RhoC))",
+            "((EAS + DFS) / cbrt(EAS))",
+            "((ETC^6) * (EAS / VBdispC))",
+            "((EpsilonC + DFC) + (EAS * DFS))"
+        ],
+        "coefficients": [
+            0.09499908040499949,
+            -0.044531953421305136,
+            -0.3159909079027822,
+            -3.269978813566844e-05,
+            -0.0495177898334797,
+            0.004977551371232949,
+            0.06475337709423534,
+            0.2720727556002091,
+            0.04849602334894355,
+            -3.039018740226363e-05,
+            0.09593396346607104
+        ],
+        "constant": -1.1205210733285889,
+        "rmse_val": 0.2487957291020013
+    },
+    "35": {
+        "alpha": 0.061054022965853265,
+        "expressions": [
+            "((IPS + DFS) - (EpsilonC - DFS))",
+            "(exp(VBdispC) + (RhoC * DFS))",
+            "((GapC / DFS) + (|RhoC - ETC|))",
+            "((DFC^6) * (EAS / CBdispC))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(cbrt(GapS) + (RhoC * DFS))",
+            "((EpsilonC * DFS) - (EAS - IPS))",
+            "((RhoC * DFS) + (1.0 / RhoC))",
+            "((EAS + DFS) / cbrt(EAS))",
+            "((ETC^6) * (EAS / VBdispC))",
+            "((ETC^6) * (EAS - CBdispC))",
+            "((EpsilonC + DFC) + (EAS * DFS))"
+        ],
+        "coefficients": [
+            0.08622000131974494,
+            -0.04094928766184421,
+            -0.3156212703764727,
+            -3.1056446623324535e-05,
+            -0.027724122499261938,
+            -0.005711596395018967,
+            0.06705135294276127,
+            0.2744539078575543,
+            0.04553053591567997,
+            -2.8930421150827214e-05,
+            -7.679548751514768e-05,
+            0.09132751928402064
+        ],
+        "constant": -1.1249733413914271,
+        "rmse_val": 0.24800278060707204
+    },
+    "36": {
+        "alpha": 0.058251367124689264,
+        "expressions": [
+            "((DFS / EAS) / (|ETS - GapC|))",
+            "((IPS + DFS) - (EpsilonC - DFS))",
+            "(exp(VBdispC) + (RhoC * DFS))",
+            "((GapC / DFS) + (|RhoC - ETC|))",
+            "((DFC^6) * (EAS / CBdispC))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(sqrt(GapS) - (RhoC * ETC))",
+            "(cbrt(GapS) + (RhoC * DFS))",
+            "((EpsilonC * DFS) - (EAS - IPS))",
+            "((RhoC * DFS) + (1.0 / RhoC))",
+            "((EAS + DFS) / cbrt(EAS))",
+            "(ln(ETC) / (EAS * VBdispC))",
+            "((ETC^6) * (EAS / VBdispC))",
+            "((ETC^6) * (EAS - CBdispC))",
+            "((EpsilonC + DFC) + (EAS * DFS))"
+        ],
+        "coefficients": [
+            0.00012869057523165936,
+            0.09571832280851776,
+            -0.036709169785495065,
+            -0.35068094400795585,
+            -1.6222536730232753e-05,
+            -0.017489075834232603,
+            0.259656586301543,
+            0.3772996420145494,
+            0.04445132305510744,
+            -0.03786482026206563,
+            -0.009558739296192525,
+            -0.0035694831421713394,
+            9.442710447336235e-06,
+            -0.0005228557840176417,
+            0.08648480712447404
+        ],
+        "constant": -1.15029607720199,
+        "rmse_val": 0.25291087858297556
+    },
+    "37": {
+        "alpha": 0.05557736586486878,
+        "expressions": [
+            "((DFS / EAS) / (|ETS - GapC|))",
+            "((IPS + DFS) - (EpsilonC - DFS))",
+            "(exp(VBdispC) + (RhoC * DFS))",
+            "((GapC / DFS) + (|RhoC - ETC|))",
+            "((DFC^6) * (EAS / CBdispC))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(sqrt(GapS) - (RhoC * ETC))",
+            "(cbrt(GapS) + (RhoC * DFS))",
+            "((EpsilonC * DFS) - (EAS - IPS))",
+            "((RhoC * DFS) + (1.0 / RhoC))",
+            "((EAS + DFS) / cbrt(EAS))",
+            "(ln(ETC) / (EAS * VBdispC))",
+            "((ETC^6) * (EAS / VBdispC))",
+            "((ETC^6) * (EAS - CBdispC))",
+            "((EpsilonC + DFC) + (EAS * DFS))"
+        ],
+        "coefficients": [
+            0.00012869057523165936,
+            0.09571832280851776,
+            -0.036709169785495065,
+            -0.35068094400795585,
+            -1.6222536730232753e-05,
+            -0.017489075834232603,
+            0.259656586301543,
+            0.3772996420145494,
+            0.04445132305510744,
+            -0.03786482026206563,
+            -0.009558739296192525,
+            -0.0035694831421713394,
+            9.442710447336235e-06,
+            -0.0005228557840176417,
+            0.08648480712447404
+        ],
+        "constant": -1.15029607720199,
+        "rmse_val": 0.25291087858297556
+    },
+    "38": {
+        "alpha": 0.053026113359119866,
+        "expressions": [
+            "((DFS / EAS) / (|ETS - GapC|))",
+            "((IPS + DFS) - (EpsilonC - DFS))",
+            "(exp(VBdispC) + (RhoC * DFS))",
+            "((GapC / DFS) + (|RhoC - ETC|))",
+            "((DFC^6) * (EAS / CBdispC))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(sqrt(GapS) - (RhoC * ETC))",
+            "(cbrt(GapS) + (RhoC * DFS))",
+            "((EpsilonC * DFS) - (EAS - IPS))",
+            "((EAS + DFS) / cbrt(EAS))",
+            "(ln(ETC) / (EAS * VBdispC))",
+            "(sqrt(GapC) + (RhoC * DFS))",
+            "((ETC^6) * (EAS / VBdispC))",
+            "((ETC^6) * (EAS - CBdispC))",
+            "((EpsilonC + DFC) + (EAS * DFS))"
+        ],
+        "coefficients": [
+            0.00012754787740712045,
+            0.005552560547405789,
+            0.054816078640866975,
+            -0.2469911004962602,
+            -2.480046301337696e-05,
+            0.6712969941454686,
+            0.7398253012090608,
+            -1.6763697458587867,
+            0.06591167780722032,
+            -0.025248864552420754,
+            -0.004595677337364172,
+            1.1468235411269814,
+            2.2168736155123837e-05,
+            -0.0005881036866382536,
+            0.09089215008699907
+        ],
+        "constant": -1.2900083885597682,
+        "rmse_val": 0.25056807152465294
+    },
+    "39": {
+        "alpha": 0.05059197488435825,
+        "expressions": [
+            "((DFS / EAS) / (|ETS - GapC|))",
+            "((IPS + DFS) - (EpsilonC - DFS))",
+            "(exp(VBdispC) + (RhoC * DFS))",
+            "((GapC / DFS) + (|RhoC - ETC|))",
+            "((DFC^6) * (EAS / CBdispC))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(sqrt(GapS) - (RhoC * ETC))",
+            "(cbrt(GapS) + (RhoC * DFS))",
+            "((EpsilonC * DFS) - (EAS - IPS))",
+            "((EAS + DFS) / cbrt(EAS))",
+            "(ln(ETC) / (EAS * VBdispC))",
+            "(sqrt(GapC) + (RhoC * DFS))",
+            "((ETC^6) * (EAS / VBdispC))",
+            "((ETC^6) * (EAS - CBdispC))",
+            "((EpsilonC + DFC) + (EAS * DFS))"
+        ],
+        "coefficients": [
+            0.00012754787740712045,
+            0.005552560547405789,
+            0.054816078640866975,
+            -0.2469911004962602,
+            -2.480046301337696e-05,
+            0.6712969941454686,
+            0.7398253012090608,
+            -1.6763697458587867,
+            0.06591167780722032,
+            -0.025248864552420754,
+            -0.004595677337364172,
+            1.1468235411269814,
+            2.2168736155123837e-05,
+            -0.0005881036866382536,
+            0.09089215008699907
+        ],
+        "constant": -1.2900083885597682,
+        "rmse_val": 0.25056807152465294
+    },
+    "40": {
+        "alpha": 0.04826957437677871,
+        "expressions": [
+            "((DFS / EAS) / (|ETS - GapC|))",
+            "((IPS + DFS) - (EpsilonC - DFS))",
+            "(exp(VBdispC) + (RhoC * DFS))",
+            "((GapC / DFS) + (|RhoC - ETC|))",
+            "((DFC^6) * (EAS / CBdispC))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(sqrt(GapS) - (RhoC * ETC))",
+            "(cbrt(GapS) + (RhoC * DFS))",
+            "((EpsilonC * DFS) - (EAS - IPS))",
+            "((EAS + DFS) / cbrt(EAS))",
+            "(ln(ETC) / (EAS * VBdispC))",
+            "(sqrt(GapC) + (RhoC * DFS))",
+            "((ETC^6) * (EAS / VBdispC))",
+            "((ETC^6) * (EAS - CBdispC))",
+            "((|EpsilonC - ETC|) + (EAS * DFS))",
+            "((EpsilonC + DFC) + (EAS * DFS))"
+        ],
+        "coefficients": [
+            8.513635170608271e-05,
+            -0.029829235387094664,
+            0.03596657232241305,
+            -0.2469534589397112,
+            -3.246441410473547e-05,
+            0.9578923711732136,
+            0.9409610317672726,
+            -2.4859660488396593,
+            0.07170600467307682,
+            -0.025607905805011814,
+            -0.003589436637717152,
+            1.6527685688913645,
+            1.8160785318318054e-05,
+            -0.0006762965756248531,
+            0.26710516945064683,
+            -0.18168902019649302
+        ],
+        "constant": -1.3776365631079361,
+        "rmse_val": 0.24536696356065085
+    },
+    "41": {
+        "alpha": 0.04605378255822415,
+        "expressions": [
+            "((DFS / EAS) / (|ETS - GapC|))",
+            "((IPS + DFS) - (EpsilonC - DFS))",
+            "(exp(VBdispC) + (RhoC * DFS))",
+            "((GapC / DFS) + (|RhoC - ETC|))",
+            "((DFC^6) * (EAS / CBdispC))",
+            "(sqrt(ETS) + (RhoC * DFS))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "((IPS^3) + (AtomNumC * DFC))",
+            "(sqrt(GapS) - (RhoC * ETC))",
+            "(sqrt(GapS) + (DFS + VBdispC))",
+            "((EpsilonC * DFS) - (EAS - IPS))",
+            "((EAS + DFS) / cbrt(EAS))",
+            "(ln(ETC) / (EAS * VBdispC))",
+            "(sqrt(GapC) + (RhoC * DFS))",
+            "((ETC^6) * (EAS / VBdispC))",
+            "((ETC^6) * (EAS - CBdispC))",
+            "((|EpsilonC - ETC|) + (EAS * DFS))",
+            "((EpsilonC + DFC) + (EAS * DFS))"
+        ],
+        "coefficients": [
+            0.0001558538181754909,
+            0.1259913288486713,
+            -0.5386910904523037,
+            -0.273008533525517,
+            2.7147665103608394e-05,
+            -0.5425213235950076,
+            -0.0434296383449636,
+            0.0003801171078588443,
+            0.8955760019820731,
+            0.60784250298886,
+            -0.029246711843807522,
+            -0.01162150491431529,
+            -0.0008523491261029896,
+            1.000287927652285,
+            1.7742259757488713e-06,
+            -0.0008468269506545255,
+            0.0781980276331813,
+            -0.011131733976941819
+        ],
+        "constant": -1.1852416270037696,
+        "rmse_val": 0.24471056088824192
+    },
+    "42": {
+        "alpha": 0.043939705607607904,
+        "expressions": [
+            "((DFS / EAS) / (|ETS - GapC|))",
+            "((IPS + DFS) - (EpsilonC - DFS))",
+            "((GapC / DFS) + (|RhoC - ETS|))",
+            "((GapC / DFS) + (|RhoC - ETC|))",
+            "((DFC^6) * (EAS / CBdispC))",
+            "(sqrt(ETS) + (RhoC * DFS))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "((IPS^3) + (AtomNumC * DFC))",
+            "(sqrt(GapS) - (RhoC * ETC))",
+            "(sqrt(GapS) + (DFS + VBdispC))",
+            "((EpsilonC * DFS) - (EAS - IPS))",
+            "((EAS + DFS) / cbrt(EAS))",
+            "(ln(ETC) / (EAS * VBdispC))",
+            "(sqrt(GapC) + (RhoC * DFS))",
+            "((ETC^6) * (EAS / VBdispC))",
+            "((ETC^6) * (EAS - CBdispC))",
+            "((|EpsilonC - ETC|) + (EAS * DFS))",
+            "((EpsilonC + DFC) + (EAS * DFS))"
+        ],
+        "coefficients": [
+            0.00017851541552476284,
+            0.054940485031770576,
+            0.009406028180227967,
+            -0.36839258718910667,
+            2.8800168638445536e-05,
+            0.5495429502248756,
+            0.06297703152723226,
+            0.00037360543877734584,
+            0.22085189752039872,
+            0.00454685232212766,
+            0.008204626733793274,
+            -0.007305424698903268,
+            -0.0008745145533279136,
+            0.12249503623115314,
+            -8.477332389960284e-07,
+            -0.0007665263820127355,
+            -0.08850668997999872,
+            0.14159012454973868
+        ],
+        "constant": -1.2216370859812604,
+        "rmse_val": 0.24237829275046927
+    },
+    "43": {
+        "alpha": 0.04192267435236916,
+        "expressions": [
+            "((DFS / EAS) / (|ETS - GapC|))",
+            "((IPS + DFS) - (EpsilonC - DFS))",
+            "((GapC / DFS) + (|RhoC - ETS|))",
+            "((GapC / DFS) + (|RhoC - ETC|))",
+            "((DFC^6) * (EAS / CBdispC))",
+            "(sqrt(ETS) + (RhoC * DFS))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "((IPS^3) + (AtomNumC * DFC))",
+            "(sqrt(GapS) - (RhoC * ETC))",
+            "(sqrt(GapS) + (DFS + VBdispC))",
+            "((EpsilonC * DFS) - (EAS - IPS))",
+            "((EAS + DFS) / cbrt(EAS))",
+            "(ln(ETC) / (EAS * VBdispC))",
+            "(sqrt(GapC) + (RhoC * DFS))",
+            "((ETC^6) * (EAS / VBdispC))",
+            "((ETC^6) * (EAS - CBdispC))",
+            "((|EpsilonC - ETC|) + (EAS * DFS))",
+            "((EpsilonC + DFC) + (EAS * DFS))"
+        ],
+        "coefficients": [
+            0.00017851541552476284,
+            0.054940485031770576,
+            0.009406028180227967,
+            -0.36839258718910667,
+            2.8800168638445536e-05,
+            0.5495429502248756,
+            0.06297703152723226,
+            0.00037360543877734584,
+            0.22085189752039872,
+            0.00454685232212766,
+            0.008204626733793274,
+            -0.007305424698903268,
+            -0.0008745145533279136,
+            0.12249503623115314,
+            -8.477332389960284e-07,
+            -0.0007665263820127355,
+            -0.08850668997999872,
+            0.14159012454973868
+        ],
+        "constant": -1.2216370859812604,
+        "rmse_val": 0.24237829275046927
+    },
+    "44": {
+        "alpha": 0.03999823395608933,
+        "expressions": [
+            "((DFS / EAS) / (|ETS - GapC|))",
+            "((IPS + DFS) - (EpsilonC - DFS))",
+            "((GapC / DFS) + (|RhoC - ETC|))",
+            "((DFC^6) / (Hab - CBdispC))",
+            "((DFC^6) * (EAS / CBdispC))",
+            "(sqrt(ETS) + (RhoC * DFS))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "((IPS^3) + (AtomNumC * DFC))",
+            "(sqrt(GapS) - (RhoC * ETC))",
+            "(sqrt(GapS) + (DFS + VBdispC))",
+            "((EpsilonC * DFS) - (EAS - IPS))",
+            "((EAS + DFS) / cbrt(EAS))",
+            "(ln(ETC) / (EAS * VBdispC))",
+            "(sqrt(GapC) + (RhoC * DFS))",
+            "((ETC^6) * (EAS / VBdispC))",
+            "((ETC^6) * (EAS - CBdispC))",
+            "((|EpsilonC - ETC|) + (EAS * DFS))",
+            "((EpsilonC + DFC) + (EAS * DFS))"
+        ],
+        "coefficients": [
+            0.00015984236903951929,
+            0.11424508397726175,
+            -0.40075610235719483,
+            1.5705871107668298e-05,
+            6.0717985842268525e-05,
+            0.6425112311263147,
+            -0.13146470706084518,
+            0.0003917925552102751,
+            0.21780198398425213,
+            0.0029234227381406317,
+            -0.007954780701461236,
+            -0.003783789609255449,
+            0.00018447727844136193,
+            0.11103009201399058,
+            1.2474665050530578e-06,
+            -0.0008433987991561125,
+            -0.01744737179736476,
+            0.10411475818464896
+        ],
+        "constant": -1.2053215634193133,
+        "rmse_val": 0.2576654110722876
+    },
+    "45": {
+        "alpha": 0.038162134079493565,
+        "expressions": [
+            "((DFS / EAS) / (|ETS - GapC|))",
+            "((IPS + DFS) - (EpsilonC - DFS))",
+            "((GapC / DFS) + (|RhoC - ETC|))",
+            "((GapC / VBdispC) / (EpsilonC - GapS))",
+            "((GapC / EAS) / (DFS - DFC))",
+            "((DFC^6) / (Hab - CBdispC))",
+            "(sqrt(ETS) + (RhoC * DFS))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "((IPS^3) + (AtomNumC * DFC))",
+            "(sqrt(GapS) - (RhoC * ETC))",
+            "(sqrt(GapS) + (DFS + VBdispC))",
+            "((EpsilonC * DFS) - (EAS - IPS))",
+            "((EAS + DFS) / cbrt(EAS))",
+            "(ln(ETC) / (EAS * VBdispC))",
+            "(sqrt(GapC) + (RhoC * DFS))",
+            "((ETC^6) * (EAS / VBdispC))",
+            "((ETC^6) * (EAS - CBdispC))",
+            "((|EpsilonC - ETC|) + (EAS * DFS))",
+            "((EpsilonC + DFC) + (EAS * DFS))"
+        ],
+        "coefficients": [
+            0.0001504737523563107,
+            -0.004329169478883754,
+            -0.2844380239270883,
+            -0.0013190399129820317,
+            -0.00445806889873476,
+            -4.063512496904692e-06,
+            -0.5469988656708151,
+            0.34760820586876784,
+            0.0002364554503160401,
+            0.08806768272625494,
+            -0.07060005771713218,
+            0.1530515575476991,
+            0.0061621771523439365,
+            0.0024768346917896163,
+            0.26789831824693894,
+            -3.8468920028817045e-06,
+            -0.0001484663140332239,
+            -0.4777139020668166,
+            0.5375105125182446
+        ],
+        "constant": -1.1230822929475148,
+        "rmse_val": 0.23910180697892952
+    },
+    "46": {
+        "alpha": 0.036410319493106746,
+        "expressions": [
+            "((DFS + ETC)^6)",
+            "((DFS / EAS) / (|ETS - GapC|))",
+            "((IPS + DFS) - ln(AtomNumC))",
+            "((IPS + DFS) - (EpsilonC - DFS))",
+            "((GapC / DFS) + (|RhoC - ETC|))",
+            "((GapC / VBdispC) / (EpsilonC - GapS))",
+            "((GapC / EAS) / (DFS - DFC))",
+            "((DFC^6) / (Hab - CBdispC))",
+            "(sqrt(ETS) + (RhoC * DFS))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "((IPS^3) + (AtomNumC * DFC))",
+            "(sqrt(GapS) - (RhoC * ETC))",
+            "(sqrt(GapS) + (DFS + VBdispC))",
+            "((EpsilonC * DFS) - (EAS - IPS))",
+            "((EAS + DFS) / cbrt(EAS))",
+            "(ln(ETC) / (EAS * VBdispC))",
+            "(sqrt(GapC) + (RhoC * DFS))",
+            "((ETC^6) * (EAS / VBdispC))",
+            "((ETC^6) * (EAS - CBdispC))",
+            "((EpsilonC + DFC) + (EAS * DFS))"
+        ],
+        "coefficients": [
+            83.10004980222146,
+            6.624153114667739e-05,
+            0.18888508591668166,
+            -0.01713511308003036,
+            -0.45061386914450224,
+            -0.0010783976931100097,
+            -0.0031606707910425023,
+            5.903414635716362e-06,
+            -1.2581950780363174,
+            0.16214538679882615,
+            -0.0005215263629210079,
+            0.6094698659779333,
+            -0.19628455303524134,
+            0.13070440514905735,
+            0.02129141834427068,
+            0.004189184802917646,
+            0.6924259038929799,
+            -3.361244851856889e-05,
+            0.00011708221811199842,
+            0.06946159759810008
+        ],
+        "constant": -1.1460940120858971,
+        "rmse_val": 0.2732698095632707
+    },
+    "47": {
+        "alpha": 0.03473892112083116,
+        "expressions": [
+            "((DFS + ETC)^6)",
+            "((DFS / EAS) / (|ETS - GapC|))",
+            "((IPS + DFS) - ln(AtomNumC))",
+            "((IPS + DFS) - (EpsilonC - DFS))",
+            "((GapC / DFS) + (|RhoC - ETC|))",
+            "((GapC / VBdispC) / (EpsilonC - GapS))",
+            "((GapC / EAS) / (DFS - DFC))",
+            "((DFC^6) / (Hab - CBdispC))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "((IPS^3) + (AtomNumC * DFC))",
+            "(sqrt(GapS) - (RhoC * ETC))",
+            "(sqrt(GapS) + (DFS + VBdispC))",
+            "((EpsilonC * DFS) - (EAS - IPS))",
+            "((RhoC - EAS) / (ETS - GapC))",
+            "((EAS + DFS) / cbrt(EAS))",
+            "(ln(ETC) / (EAS * VBdispC))",
+            "(sqrt(GapC) + (RhoC * DFS))",
+            "((ETC^6) * (EAS / VBdispC))",
+            "((ETC^6) * (EAS - CBdispC))",
+            "((EpsilonC + DFC) + (EAS * DFS))"
+        ],
+        "coefficients": [
+            97.06294903034299,
+            -0.00027103574324100334,
+            0.19547476678506662,
+            0.00724257631955211,
+            -0.6502095483476473,
+            -0.0009250267147775193,
+            -0.00339500754631053,
+            3.3058884983639188e-06,
+            -0.05417666829677936,
+            -0.0005031279025431244,
+            0.20449189625116385,
+            -0.34395078230343784,
+            0.13058827430454506,
+            -0.0037646620105085573,
+            -0.00967683051371369,
+            -0.0008195039405638563,
+            -0.04854637970069048,
+            6.539335116348281e-06,
+            -0.0005483856051707603,
+            0.07256431614913543
+        ],
+        "constant": -1.2063975212264255,
+        "rmse_val": 0.2848623570456407
+    },
+    "48": {
+        "alpha": 0.03314424749466426,
+        "expressions": [
+            "((DFS + ETC)^6)",
+            "((DFS / EAS) / (|ETS - GapC|))",
+            "((IPS + DFS) - ln(AtomNumC))",
+            "((IPS + DFS) - (EpsilonC - DFS))",
+            "((GapC / DFS) + (|RhoC - ETC|))",
+            "((GapC / VBdispC) / (EpsilonC - GapS))",
+            "((GapC / EAS) / (DFS - DFC))",
+            "((DFC^6) / (Hab - CBdispC))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "((IPS^3) + (AtomNumC * DFC))",
+            "(sqrt(GapS) - (RhoC * ETC))",
+            "((EpsilonC * DFS) - (EAS - IPS))",
+            "((RhoC - EAS) / (ETS - GapC))",
+            "((EAS * DFS) / (EpsilonC - GapS))",
+            "((EAS + DFS) / cbrt(EAS))",
+            "(ln(ETC) / (EAS * VBdispC))",
+            "(sqrt(GapC) + (RhoC * DFS))",
+            "((ETC^6) * (EAS / VBdispC))",
+            "((ETC^6) * (EAS - CBdispC))",
+            "((EpsilonC + DFC) + (EAS * DFS))"
+        ],
+        "coefficients": [
+            82.42627009238129,
+            -0.00015347520729822189,
+            0.07143412959972427,
+            0.024582478053144296,
+            -0.5532981111910926,
+            0.0008024534724028478,
+            -0.0032954233878141185,
+            5.182822348293583e-06,
+            -0.15679319463295363,
+            5.642174090949416e-05,
+            0.2270991600045263,
+            0.12497942892084149,
+            -0.0030111216382388154,
+            0.031657014855613966,
+            -0.02874902629740896,
+            -0.0011709631795466689,
+            0.033828415573953434,
+            1.0172348060107649e-05,
+            -0.0005493915361536691,
+            0.03712305665820148
+        ],
+        "constant": -1.1632660918889397,
+        "rmse_val": 0.27102108061601576
+    },
+    "49": {
+        "alpha": 0.03162277660168379,
+        "expressions": [
+            "((DFS + ETC)^6)",
+            "((DFS / EAS) / (|ETS - GapC|))",
+            "((IPS + DFS) - ln(AtomNumC))",
+            "((IPS + DFS) - (EpsilonC - DFS))",
+            "((GapC / DFS) + (|RhoC - ETC|))",
+            "((GapC / VBdispC) / (EpsilonC - GapS))",
+            "((GapC / EAS) / (DFS - DFC))",
+            "((DFC^6) / (Hab - CBdispC))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "((IPS^3) + (AtomNumC * DFC))",
+            "(sqrt(GapS) - (RhoC * ETC))",
+            "((EpsilonC * DFS) - (EAS - IPS))",
+            "((RhoC - EAS) / (ETS - GapC))",
+            "((EAS * DFS) / (EpsilonC - GapS))",
+            "((EAS + DFS) / cbrt(EAS))",
+            "(ln(ETC) / (EAS * VBdispC))",
+            "(sqrt(GapC) + (RhoC * DFS))",
+            "((ETC^6) * (EAS / VBdispC))",
+            "((ETC^6) * (EAS - CBdispC))",
+            "((EpsilonC + DFC) + (EAS * DFS))"
+        ],
+        "coefficients": [
+            82.42627009238129,
+            -0.00015347520729822189,
+            0.07143412959972427,
+            0.024582478053144296,
+            -0.5532981111910926,
+            0.0008024534724028478,
+            -0.0032954233878141185,
+            5.182822348293583e-06,
+            -0.15679319463295363,
+            5.642174090949416e-05,
+            0.2270991600045263,
+            0.12497942892084149,
+            -0.0030111216382388154,
+            0.031657014855613966,
+            -0.02874902629740896,
+            -0.0011709631795466689,
+            0.033828415573953434,
+            1.0172348060107649e-05,
+            -0.0005493915361536691,
+            0.03712305665820148
+        ],
+        "constant": -1.1632660918889397,
+        "rmse_val": 0.27102108061601576
+    }
+}

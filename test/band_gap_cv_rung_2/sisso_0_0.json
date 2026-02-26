@@ -1,0 +1,72 @@
+{
+    "dim_1": {
+        "expressions": [
+            "(|(I_q4_std + Br_q4_mean) - (Pb_q6_mean * Br_q6_mean)|)"
+        ],
+        "coefficients": [
+            -4.289101654898285
+        ],
+        "constant": 0.6443166482452711,
+        "rmse_val": 0.18274352127092547
+    },
+    "dim_2": {
+        "expressions": [
+            "(|(Pb_q4_std + Br_q6_mean) - cbrt(Pb_q6_std)|)",
+            "((Cs_q6_mean * Br_q4_mean) / (Sn_q4_mean + Br_q6_mean))"
+        ],
+        "coefficients": [
+            -0.8286798085399787,
+            9.191727450390738
+        ],
+        "constant": 0.2940658318738645,
+        "rmse_val": 0.1751446283990065
+    },
+    "dim_3": {
+        "expressions": [
+            "(|(I_q6_mean + I_q4_mean) - cbrt(I_q4_mean)|)",
+            "((|Pb_q4_std - Cs_q4_mean|) + (Cs_q6_std + Br_q6_mean))",
+            "((Cs_q6_mean * Br_q4_mean) / (Sn_q4_mean + Br_q6_mean))"
+        ],
+        "coefficients": [
+            1.950496582403863,
+            -0.8126089972458135,
+            8.348386528958972
+        ],
+        "constant": 0.436009467949432,
+        "rmse_val": 0.14908597632548323
+    },
+    "dim_4": {
+        "expressions": [
+            "(|(Cs_q4_mean + Br_q4_mean) - cbrt(Sn_q6_std)|)",
+            "((Pb_q6_std * Pb_q4_mean) / (Sn_q4_mean - I_q4_mean))",
+            "((|I_q6_mean - Br_q4_mean|) + (Cs_q4_mean + Br_q6_mean))",
+            "((Cs_q6_mean * Br_q4_mean) / (Sn_q4_mean + Br_q6_mean))"
+        ],
+        "coefficients": [
+            0.5906316561944269,
+            0.8322850828567558,
+            -1.112495844776351,
+            9.365402209385042
+        ],
+        "constant": 0.8198091360586062,
+        "rmse_val": 0.17101794255707628
+    },
+    "dim_5": {
+        "expressions": [
+            "((Cs_q6_std^2) * (|Pb_q6_std - Br_q6_std|))",
+            "(|(Cs_q4_mean + Br_q4_mean) - cbrt(Sn_q6_std)|)",
+            "((Pb_q6_std * Pb_q4_mean) / (Sn_q4_mean - I_q4_mean))",
+            "((|I_q6_mean - Br_q4_mean|) + (Cs_q4_mean + Br_q6_mean))",
+            "((Cs_q6_mean * Br_q4_mean) / (Sn_q4_mean + Br_q6_mean))"
+        ],
+        "coefficients": [
+            -259.915915931079,
+            0.5872851033682789,
+            0.8414457836677397,
+            -1.085578352708311,
+            9.57306919317249
+        ],
+        "constant": 0.8151449047793188,
+        "rmse_val": 0.17073215168961076
+    }
+}

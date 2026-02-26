@@ -1,0 +1,1158 @@
+{
+    "0": {
+        "alpha": 0.31622776601683794,
+        "expressions": [
+            "(sqrt(IPS) - (RhoC - DFS))"
+        ],
+        "coefficients": [
+            1.2212847279845562
+        ],
+        "constant": -1.3431633959289404,
+        "rmse_val": 0.194194308914321
+    },
+    "1": {
+        "alpha": 0.3017114810529294,
+        "expressions": [
+            "(sqrt(IPS) - (RhoC - DFS))"
+        ],
+        "coefficients": [
+            1.2212847279845562
+        ],
+        "constant": -1.3431633959289404,
+        "rmse_val": 0.194194308914321
+    },
+    "2": {
+        "alpha": 0.2878615592354568,
+        "expressions": [
+            "(sqrt(IPS) - (RhoC - DFS))"
+        ],
+        "coefficients": [
+            1.2212847279845562
+        ],
+        "constant": -1.3431633959289404,
+        "rmse_val": 0.194194308914321
+    },
+    "3": {
+        "alpha": 0.2746474114816052,
+        "expressions": [
+            "(sqrt(IPS) - (RhoC - DFS))"
+        ],
+        "coefficients": [
+            1.2212847279845562
+        ],
+        "constant": -1.3431633959289404,
+        "rmse_val": 0.194194308914321
+    },
+    "4": {
+        "alpha": 0.26203985288583487,
+        "expressions": [
+            "(sqrt(IPS) - (RhoC - DFS))"
+        ],
+        "coefficients": [
+            1.2212847279845562
+        ],
+        "constant": -1.3431633959289404,
+        "rmse_val": 0.194194308914321
+    },
+    "5": {
+        "alpha": 0.25001103826179294,
+        "expressions": [
+            "(sqrt(IPS) - (RhoC - DFS))"
+        ],
+        "coefficients": [
+            1.2212847279845562
+        ],
+        "constant": -1.3431633959289404,
+        "rmse_val": 0.194194308914321
+    },
+    "6": {
+        "alpha": 0.23853440064314194,
+        "expressions": [
+            "((DFS^2) + (EpsilonC - IPS))",
+            "(sqrt(IPS) - (RhoC - DFS))"
+        ],
+        "coefficients": [
+            -0.08225907267634228,
+            0.9545236423182089
+        ],
+        "constant": -1.3034342467553246,
+        "rmse_val": 0.22393798275942384
+    },
+    "7": {
+        "alpha": 0.22758459260747882,
+        "expressions": [
+            "((DFS^2) + (EpsilonC - IPS))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(sqrt(GapS) + (DFS + VBdispC))"
+        ],
+        "coefficients": [
+            -0.07773236848201283,
+            0.6972379175050474,
+            0.3913638572540237
+        ],
+        "constant": -1.2562215987684702,
+        "rmse_val": 0.23074625614487287
+    },
+    "8": {
+        "alpha": 0.2171374302937518,
+        "expressions": [
+            "((DFS^2) + (EpsilonC - IPS))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(sqrt(GapS) + (DFS + VBdispC))"
+        ],
+        "coefficients": [
+            -0.07773236848201283,
+            0.6972379175050474,
+            0.3913638572540237
+        ],
+        "constant": -1.2562215987684702,
+        "rmse_val": 0.23074625614487287
+    },
+    "9": {
+        "alpha": 0.2071698399895307,
+        "expressions": [
+            "((DFS^2) + (EpsilonC - IPS))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(sqrt(GapS) + (DFS + VBdispC))"
+        ],
+        "coefficients": [
+            -0.07773236848201283,
+            0.6972379175050474,
+            0.3913638572540237
+        ],
+        "constant": -1.2562215987684702,
+        "rmse_val": 0.23074625614487287
+    },
+    "10": {
+        "alpha": 0.19765980717016332,
+        "expressions": [
+            "((DFS^2) + (EpsilonC - IPS))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(sqrt(GapS) + (DFS + VBdispC))"
+        ],
+        "coefficients": [
+            -0.07773236848201283,
+            0.6972379175050474,
+            0.3913638572540237
+        ],
+        "constant": -1.2562215987684702,
+        "rmse_val": 0.23074625614487287
+    },
+    "11": {
+        "alpha": 0.18858632787726498,
+        "expressions": [
+            "((DFS^2) + (EpsilonC - IPS))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(sqrt(GapS) + (DFS + VBdispC))"
+        ],
+        "coefficients": [
+            -0.07773236848201283,
+            0.6972379175050474,
+            0.3913638572540237
+        ],
+        "constant": -1.2562215987684702,
+        "rmse_val": 0.23074625614487287
+    },
+    "12": {
+        "alpha": 0.17992936232915527,
+        "expressions": [
+            "((DFS^2) + (EpsilonC - IPS))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(sqrt(GapS) + (DFS + VBdispC))"
+        ],
+        "coefficients": [
+            -0.07773236848201283,
+            0.6972379175050474,
+            0.3913638572540237
+        ],
+        "constant": -1.2562215987684702,
+        "rmse_val": 0.23074625614487287
+    },
+    "13": {
+        "alpha": 0.17166979066078603,
+        "expressions": [
+            "((DFS^2) + (EpsilonC - IPS))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(sqrt(GapS) + (DFS + VBdispC))",
+            "((AtomNumC * DFS) + (AtomNumC / RhoC))"
+        ],
+        "coefficients": [
+            -0.06346662963411362,
+            0.6245875856952514,
+            0.24288132566470233,
+            0.0010581403559627317
+        ],
+        "constant": -1.1925741721444305,
+        "rmse_val": 0.20251911974778017
+    },
+    "14": {
+        "alpha": 0.16378937069540636,
+        "expressions": [
+            "((DFS^2) + (EpsilonC - IPS))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(sqrt(GapS) + (DFS + VBdispC))",
+            "((AtomNumC * DFS) + (AtomNumC / RhoC))"
+        ],
+        "coefficients": [
+            -0.06346662963411362,
+            0.6245875856952514,
+            0.24288132566470233,
+            0.0010581403559627317
+        ],
+        "constant": -1.1925741721444305,
+        "rmse_val": 0.20251911974778017
+    },
+    "15": {
+        "alpha": 0.1562706976546995,
+        "expressions": [
+            "((DFS^2) + (EpsilonC - IPS))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(sqrt(GapS) + (DFS + VBdispC))",
+            "((AtomNumC * DFS) + (AtomNumC / RhoC))"
+        ],
+        "coefficients": [
+            -0.06346662963411362,
+            0.6245875856952514,
+            0.24288132566470233,
+            0.0010581403559627317
+        ],
+        "constant": -1.1925741721444305,
+        "rmse_val": 0.20251911974778017
+    },
+    "16": {
+        "alpha": 0.1490971657184064,
+        "expressions": [
+            "((DFS^2) + (EpsilonC - IPS))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(sqrt(GapS) + (DFS + VBdispC))",
+            "((AtomNumC * DFS) + (AtomNumC / RhoC))"
+        ],
+        "coefficients": [
+            -0.06346662963411362,
+            0.6245875856952514,
+            0.24288132566470233,
+            0.0010581403559627317
+        ],
+        "constant": -1.1925741721444305,
+        "rmse_val": 0.20251911974778017
+    },
+    "17": {
+        "alpha": 0.14225293134853695,
+        "expressions": [
+            "((DFS^2) + (EpsilonC - IPS))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(sqrt(GapS) + (DFS + VBdispC))",
+            "((AtomNumC * DFS) + (AtomNumC / RhoC))"
+        ],
+        "coefficients": [
+            -0.06346662963411362,
+            0.6245875856952514,
+            0.24288132566470233,
+            0.0010581403559627317
+        ],
+        "constant": -1.1925741721444305,
+        "rmse_val": 0.20251911974778017
+    },
+    "18": {
+        "alpha": 0.13572287829716534,
+        "expressions": [
+            "((DFS^2) + (EpsilonC - IPS))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(sqrt(GapS) + (DFS + VBdispC))",
+            "((AtomNumC * DFS) + (AtomNumC / RhoC))"
+        ],
+        "coefficients": [
+            -0.06346662963411362,
+            0.6245875856952514,
+            0.24288132566470233,
+            0.0010581403559627317
+        ],
+        "constant": -1.1925741721444305,
+        "rmse_val": 0.20251911974778017
+    },
+    "19": {
+        "alpha": 0.1294925842205262,
+        "expressions": [
+            "((DFS^2) + (EpsilonC - IPS))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(sqrt(GapS) + (DFS + VBdispC))",
+            "((AtomNumC * DFS) + (AtomNumC / RhoC))"
+        ],
+        "coefficients": [
+            -0.06346662963411362,
+            0.6245875856952514,
+            0.24288132566470233,
+            0.0010581403559627317
+        ],
+        "constant": -1.1925741721444305,
+        "rmse_val": 0.20251911974778017
+    },
+    "20": {
+        "alpha": 0.1235482888256747,
+        "expressions": [
+            "((DFS^2) + (EpsilonC - IPS))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(sqrt(GapS) + (DFS + VBdispC))",
+            "((AtomNumC * DFS) + (AtomNumC / RhoC))"
+        ],
+        "coefficients": [
+            -0.06346662963411362,
+            0.6245875856952514,
+            0.24288132566470233,
+            0.0010581403559627317
+        ],
+        "constant": -1.1925741721444305,
+        "rmse_val": 0.20251911974778017
+    },
+    "21": {
+        "alpha": 0.11787686347935872,
+        "expressions": [
+            "((DFS^2) + (EpsilonC - IPS))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(sqrt(GapS) + (DFS + VBdispC))",
+            "((AtomNumC * DFS) + (AtomNumC / RhoC))"
+        ],
+        "coefficients": [
+            -0.06346662963411362,
+            0.6245875856952514,
+            0.24288132566470233,
+            0.0010581403559627317
+        ],
+        "constant": -1.1925741721444305,
+        "rmse_val": 0.20251911974778017
+    },
+    "22": {
+        "alpha": 0.11246578221198196,
+        "expressions": [
+            "((DFS^2) + (EpsilonC - IPS))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(sqrt(GapS) + (DFS + VBdispC))",
+            "((AtomNumC * DFS) + (AtomNumC / RhoC))"
+        ],
+        "coefficients": [
+            -0.06346662963411362,
+            0.6245875856952514,
+            0.24288132566470233,
+            0.0010581403559627317
+        ],
+        "constant": -1.1925741721444305,
+        "rmse_val": 0.20251911974778017
+    },
+    "23": {
+        "alpha": 0.1073030940526156,
+        "expressions": [
+            "((DFS^2) + (EpsilonC - IPS))",
+            "(sqrt(ETS) + (RhoC * DFS))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(sqrt(GapS) + (DFS + VBdispC))",
+            "((AtomNumC * DFS) + (AtomNumC / RhoC))",
+            "((PolarTensorS / EpsilonC) + (AtomNumC * DFC))"
+        ],
+        "coefficients": [
+            -0.07471852705777249,
+            0.43630249949599376,
+            0.32046275599091534,
+            0.36800275217351436,
+            0.0007739205570358378,
+            0.00018738202464312252
+        ],
+        "constant": -1.1826941694933915,
+        "rmse_val": 0.20310070309998038
+    },
+    "24": {
+        "alpha": 0.1023773966339585,
+        "expressions": [
+            "((DFS^2) + (EpsilonC - IPS))",
+            "(sqrt(ETS) + (RhoC * DFS))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(sqrt(GapS) + (DFS + VBdispC))",
+            "((AtomNumC * DFS) + (AtomNumC / RhoC))",
+            "((PolarTensorS / EpsilonC) + (AtomNumC * DFC))"
+        ],
+        "coefficients": [
+            -0.07471852705777249,
+            0.43630249949599376,
+            0.32046275599091534,
+            0.36800275217351436,
+            0.0007739205570358378,
+            0.00018738202464312252
+        ],
+        "constant": -1.1826941694933915,
+        "rmse_val": 0.20310070309998038
+    },
+    "25": {
+        "alpha": 0.09767781100894891,
+        "expressions": [
+            "((DFS^2) + (EpsilonC - IPS))",
+            "(sqrt(ETS) + (RhoC * DFS))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(sqrt(GapS) + (DFS + VBdispC))",
+            "((AtomNumC * DFS) + (AtomNumC / RhoC))",
+            "((PolarTensorS / EpsilonC) + (AtomNumC * DFC))"
+        ],
+        "coefficients": [
+            -0.07471852705777249,
+            0.43630249949599376,
+            0.32046275599091534,
+            0.36800275217351436,
+            0.0007739205570358378,
+            0.00018738202464312252
+        ],
+        "constant": -1.1826941694933915,
+        "rmse_val": 0.20310070309998038
+    },
+    "26": {
+        "alpha": 0.09319395762340776,
+        "expressions": [
+            "((DFS^2) + (EpsilonC - IPS))",
+            "(sqrt(ETS) + (RhoC * DFS))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(sqrt(GapS) + (DFS + VBdispC))",
+            "((AtomNumC * DFS) + (AtomNumC / RhoC))",
+            "((PolarTensorS / EpsilonC) + (AtomNumC * DFC))"
+        ],
+        "coefficients": [
+            -0.07471852705777249,
+            0.43630249949599376,
+            0.32046275599091534,
+            0.36800275217351436,
+            0.0007739205570358378,
+            0.00018738202464312252
+        ],
+        "constant": -1.1826941694933915,
+        "rmse_val": 0.20310070309998038
+    },
+    "27": {
+        "alpha": 0.08891593339164641,
+        "expressions": [
+            "((DFS^2) + (EpsilonC - IPS))",
+            "(sqrt(ETS) + (RhoC * DFS))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(sqrt(GapS) + (DFS + VBdispC))",
+            "((AtomNumC * DFS) + (AtomNumC / RhoC))",
+            "((PolarTensorS / EpsilonC) + (AtomNumC * DFC))"
+        ],
+        "coefficients": [
+            -0.07471852705777249,
+            0.43630249949599376,
+            0.32046275599091534,
+            0.36800275217351436,
+            0.0007739205570358378,
+            0.00018738202464312252
+        ],
+        "constant": -1.1826941694933915,
+        "rmse_val": 0.20310070309998038
+    },
+    "28": {
+        "alpha": 0.0848342898244072,
+        "expressions": [
+            "((DFS^2) + (EpsilonC - IPS))",
+            "(sqrt(ETS) + (RhoC * DFS))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(sqrt(GapS) + (DFS + VBdispC))",
+            "((AtomNumC * DFS) + (AtomNumC / RhoC))",
+            "((PolarTensorS / EpsilonC) + (AtomNumC * DFC))"
+        ],
+        "coefficients": [
+            -0.07471852705777249,
+            0.43630249949599376,
+            0.32046275599091534,
+            0.36800275217351436,
+            0.0007739205570358378,
+            0.00018738202464312252
+        ],
+        "constant": -1.1826941694933915,
+        "rmse_val": 0.20310070309998038
+    },
+    "29": {
+        "alpha": 0.08094001216083124,
+        "expressions": [
+            "((DFS^2) + (EpsilonC - IPS))",
+            "(sqrt(ETS) + (RhoC * DFS))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(sqrt(GapS) + (DFS + VBdispC))",
+            "((AtomNumC * DFS) + (AtomNumC / RhoC))",
+            "((PolarTensorS / EpsilonC) + (AtomNumC * DFC))"
+        ],
+        "coefficients": [
+            -0.07471852705777249,
+            0.43630249949599376,
+            0.32046275599091534,
+            0.36800275217351436,
+            0.0007739205570358378,
+            0.00018738202464312252
+        ],
+        "constant": -1.1826941694933915,
+        "rmse_val": 0.20310070309998038
+    },
+    "30": {
+        "alpha": 0.07722449945836257,
+        "expressions": [
+            "((DFS^2) + (EpsilonC - IPS))",
+            "(sqrt(ETS) + (RhoC * DFS))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(sqrt(GapS) + (DFS + VBdispC))",
+            "((AtomNumC * DFS) + (AtomNumC / RhoC))",
+            "((PolarTensorS / EpsilonC) + (AtomNumC * DFC))"
+        ],
+        "coefficients": [
+            -0.07471852705777249,
+            0.43630249949599376,
+            0.32046275599091534,
+            0.36800275217351436,
+            0.0007739205570358378,
+            0.00018738202464312252
+        ],
+        "constant": -1.1826941694933915,
+        "rmse_val": 0.20310070309998038
+    },
+    "31": {
+        "alpha": 0.07367954559661628,
+        "expressions": [
+            "((DFS^2) + (EpsilonC - IPS))",
+            "(sqrt(ETS) + (RhoC * DFS))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(sqrt(GapS) + (DFS + VBdispC))",
+            "((AtomNumC * DFS) + (AtomNumC / RhoC))",
+            "((PolarTensorS / EpsilonC) + (AtomNumC * DFC))"
+        ],
+        "coefficients": [
+            -0.07471852705777249,
+            0.43630249949599376,
+            0.32046275599091534,
+            0.36800275217351436,
+            0.0007739205570358378,
+            0.00018738202464312252
+        ],
+        "constant": -1.1826941694933915,
+        "rmse_val": 0.20310070309998038
+    },
+    "32": {
+        "alpha": 0.07029732115325472,
+        "expressions": [
+            "((DFS^2) + (EpsilonC - IPS))",
+            "(sqrt(ETS) + (RhoC * DFS))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(sqrt(GapS) + (DFS + VBdispC))",
+            "((AtomNumC * DFS) + (AtomNumC / RhoC))",
+            "((PolarTensorS / EpsilonC) + (AtomNumC * DFC))"
+        ],
+        "coefficients": [
+            -0.07471852705777249,
+            0.43630249949599376,
+            0.32046275599091534,
+            0.36800275217351436,
+            0.0007739205570358378,
+            0.00018738202464312252
+        ],
+        "constant": -1.1826941694933915,
+        "rmse_val": 0.20310070309998038
+    },
+    "33": {
+        "alpha": 0.06707035611184306,
+        "expressions": [
+            "((DFS^2) + (EpsilonC - IPS))",
+            "(sqrt(ETS) + (RhoC * DFS))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(sqrt(GapS) + (DFS + VBdispC))",
+            "((AtomNumC * DFS) + (AtomNumC / RhoC))",
+            "((PolarTensorS / RhoC) + (PolarTensorS * DFS))",
+            "((PolarTensorS / EpsilonC) + (AtomNumC * DFC))"
+        ],
+        "coefficients": [
+            -0.0780533889174734,
+            0.43336252967993066,
+            0.2851647211205133,
+            0.38909821469779393,
+            0.0006844611014355283,
+            2.8520138925419405e-05,
+            0.00016697863881822155
+        ],
+        "constant": -1.1746242246860579,
+        "rmse_val": 0.20269151115110834
+    },
+    "34": {
+        "alpha": 0.06399152336349263,
+        "expressions": [
+            "((DFS^2) + (EpsilonC - IPS))",
+            "(sqrt(ETS) + (RhoC * DFS))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(sqrt(GapS) + (DFS + VBdispC))",
+            "((AtomNumC * DFS) + (AtomNumC / RhoC))",
+            "((PolarTensorS / RhoC) + (PolarTensorS * DFS))",
+            "((PolarTensorS / EpsilonC) + (AtomNumC * DFC))"
+        ],
+        "coefficients": [
+            -0.0780533889174734,
+            0.43336252967993066,
+            0.2851647211205133,
+            0.38909821469779393,
+            0.0006844611014355283,
+            2.8520138925419405e-05,
+            0.00016697863881822155
+        ],
+        "constant": -1.1746242246860579,
+        "rmse_val": 0.20269151115110834
+    },
+    "35": {
+        "alpha": 0.061054022965853265,
+        "expressions": [
+            "((DFS^2) + (EpsilonC - IPS))",
+            "(sqrt(ETS) + (RhoC * DFS))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(sqrt(GapS) + (DFS + VBdispC))",
+            "((AtomNumC * DFS) + (AtomNumC / RhoC))",
+            "((PolarTensorS / RhoC) + (PolarTensorS * DFS))",
+            "((PolarTensorS / EpsilonC) + (AtomNumC * DFC))"
+        ],
+        "coefficients": [
+            -0.0780533889174734,
+            0.43336252967993066,
+            0.2851647211205133,
+            0.38909821469779393,
+            0.0006844611014355283,
+            2.8520138925419405e-05,
+            0.00016697863881822155
+        ],
+        "constant": -1.1746242246860579,
+        "rmse_val": 0.20269151115110834
+    },
+    "36": {
+        "alpha": 0.058251367124689264,
+        "expressions": [
+            "((DFS^2) + (EpsilonC - IPS))",
+            "(sqrt(ETS) + (RhoC * DFS))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(sqrt(GapS) + (DFS + VBdispC))",
+            "((RhoC + DFS) * (AtomNumC / VBdispC))",
+            "((AtomNumC * DFS) + (AtomNumC / RhoC))",
+            "((PolarTensorS / RhoC) + (PolarTensorS * DFS))",
+            "((PolarTensorS / EpsilonC) + (AtomNumC * DFC))"
+        ],
+        "coefficients": [
+            -0.06625032094798519,
+            0.8158174615777825,
+            0.42804500058016126,
+            0.20627576526992716,
+            2.537164332750111e-05,
+            8.158444624097535e-05,
+            -5.407539218634031e-05,
+            0.00016638466131212154
+        ],
+        "constant": -1.217516210252315,
+        "rmse_val": 0.1879401042665552
+    },
+    "37": {
+        "alpha": 0.05557736586486878,
+        "expressions": [
+            "((DFS^2) + (EpsilonC - IPS))",
+            "(sqrt(ETS) + (RhoC * DFS))",
+            "((GapS + CBdispC) - (EpsilonC - EAS))",
+            "(sqrt(IPS) - (EAS - DFS))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(sqrt(GapS) + (DFS + VBdispC))",
+            "((EpsilonC / PolarTensorS) / (ETS - GapC))",
+            "((EpsilonC / AtomNumC) / (ETS - GapC))",
+            "((RhoC + DFS) * (AtomNumC / VBdispC))",
+            "((RhoC + DFS) * (MolWtS / VBdispC))",
+            "((AtomNumC * DFS) + (AtomNumC / RhoC))",
+            "((PolarTensorS / EpsilonC) + (AtomNumC * DFC))"
+        ],
+        "coefficients": [
+            -0.09622222705575746,
+            0.6767509525299533,
+            -0.17724472005007785,
+            0.20592882808800822,
+            0.4363915470648031,
+            -0.17960229587592658,
+            0.5138571343553413,
+            -0.07077408727369516,
+            2.6545569600024656e-05,
+            -6.055525664780183e-06,
+            -7.606696948489158e-05,
+            0.0004159159891169008
+        ],
+        "constant": -1.1783794337963363,
+        "rmse_val": 0.19085452198285438
+    },
+    "38": {
+        "alpha": 0.053026113359119866,
+        "expressions": [
+            "((DFS^2) + (EpsilonC - IPS))",
+            "(sqrt(ETS) + (RhoC * DFS))",
+            "((GapS + CBdispC) - (EpsilonC - EAS))",
+            "(sqrt(IPS) - (EAS - DFS))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(sqrt(GapS) + (DFS + VBdispC))",
+            "((EpsilonC / PolarTensorS) / (ETS - GapC))",
+            "((RhoC + DFS) * (AtomNumC / VBdispC))",
+            "((AtomNumC * DFS) + (AtomNumC / RhoC))",
+            "((PolarTensorS / EpsilonC) + (AtomNumC * DFC))",
+            "((GapC^3) / (DFS - DFC))",
+            "((|ETC - GapC|) / (ETS - GapC))"
+        ],
+        "coefficients": [
+            -0.08129672017187194,
+            0.442904614966176,
+            -0.1292391392247102,
+            0.24315706844316,
+            0.7005950053563277,
+            -0.2961599536435193,
+            0.05615631365481935,
+            1.4497479320188905e-05,
+            -0.00039537267621514454,
+            0.000370848059937011,
+            -0.001252313526184074,
+            0.011752141276698326
+        ],
+        "constant": -1.191580838341204,
+        "rmse_val": 0.22691397692493256
+    },
+    "39": {
+        "alpha": 0.05059197488435825,
+        "expressions": [
+            "((DFS^2) + (EpsilonC - IPS))",
+            "(sqrt(ETS) + (RhoC * DFS))",
+            "((GapS + CBdispC) - (EpsilonC - EAS))",
+            "(sqrt(IPS) - (EAS - DFS))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(sqrt(GapS) + (DFS + VBdispC))",
+            "((EpsilonC / PolarTensorS) / (ETS - GapC))",
+            "((RhoC + DFS) * (AtomNumC / VBdispC))",
+            "((AtomNumC * DFS) + (AtomNumC / RhoC))",
+            "((PolarTensorS / EpsilonC) + (AtomNumC * DFC))",
+            "((GapC^3) / (DFS - DFC))",
+            "((|ETC - GapC|) / (ETS - GapC))"
+        ],
+        "coefficients": [
+            -0.08129672017187194,
+            0.442904614966176,
+            -0.1292391392247102,
+            0.24315706844316,
+            0.7005950053563277,
+            -0.2961599536435193,
+            0.05615631365481935,
+            1.4497479320188905e-05,
+            -0.00039537267621514454,
+            0.000370848059937011,
+            -0.001252313526184074,
+            0.011752141276698326
+        ],
+        "constant": -1.191580838341204,
+        "rmse_val": 0.22691397692493256
+    },
+    "40": {
+        "alpha": 0.04826957437677871,
+        "expressions": [
+            "((DFS^2) + (EpsilonC - IPS))",
+            "(sqrt(ETS) + (RhoC * DFS))",
+            "((GapS + CBdispC) - (EpsilonC - EAS))",
+            "(sqrt(IPS) - (EAS - DFS))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(sqrt(GapS) + (DFS + VBdispC))",
+            "((EpsilonC / PolarTensorS) / (ETS - GapC))",
+            "((RhoC + DFS) * (AtomNumC / VBdispC))",
+            "((AtomNumC * DFS) + (AtomNumC / RhoC))",
+            "((PolarTensorS / EpsilonC) + (AtomNumC * DFC))",
+            "((Hab / VBdispC) / (|EpsilonC - GapS|))",
+            "((GapC^3) / (DFS - DFC))",
+            "((|ETC - GapC|) / (ETS - GapC))"
+        ],
+        "coefficients": [
+            -0.08706372217563886,
+            0.46146499736046115,
+            -0.12230554853098749,
+            0.2677190582366288,
+            0.6904192523231388,
+            -0.3573027650718006,
+            0.31340221332273194,
+            6.4800285127595055e-06,
+            -0.0003996881071590256,
+            0.00034604338352128475,
+            -0.15987231720971257,
+            -0.00133929557995029,
+            -0.014534636652838575
+        ],
+        "constant": -1.1475779600159437,
+        "rmse_val": 0.3332694785806442
+    },
+    "41": {
+        "alpha": 0.04605378255822415,
+        "expressions": [
+            "((DFS^2) + (EpsilonC - IPS))",
+            "(sqrt(ETS) + (RhoC * DFS))",
+            "((GapS + CBdispC) - (EpsilonC - EAS))",
+            "(sqrt(IPS) - (EAS - DFS))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(sqrt(GapS) + (DFS + VBdispC))",
+            "((EpsilonC / PolarTensorS) / (ETS - GapC))",
+            "((RhoC + DFS) * (AtomNumC / VBdispC))",
+            "((AtomNumC * DFS) + (AtomNumC / RhoC))",
+            "((PolarTensorS / EpsilonC) + (AtomNumC * DFC))",
+            "((Hab / VBdispC) / (|EpsilonC - GapS|))",
+            "((GapC^3) / (DFS - DFC))"
+        ],
+        "coefficients": [
+            -0.08849906496434475,
+            0.40889529090162474,
+            -0.12468767291028104,
+            0.2734256314411467,
+            0.709368167534216,
+            -0.35634622781709724,
+            0.16299838844193298,
+            6.041222512252589e-06,
+            -0.00036440304208710676,
+            0.0003472784553099822,
+            -0.14846095146999316,
+            -0.0012889303002396114
+        ],
+        "constant": -1.1530038856220945,
+        "rmse_val": 0.3269946432455443
+    },
+    "42": {
+        "alpha": 0.043939705607607904,
+        "expressions": [
+            "((exp(-1.0 * DFS)) - (PolarTensorS / AtomNumC))",
+            "((DFS^2) + (EpsilonC - IPS))",
+            "(ln(ETS) * (AtomNumC / VBdispC))",
+            "(sqrt(ETS) + (RhoC * DFS))",
+            "((exp(-1.0 * ETS)) - (EAS / IPS))",
+            "((GapS + CBdispC) - (EpsilonC - EAS))",
+            "(sqrt(IPS) - (EAS - DFS))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(sqrt(GapS) + (DFS + VBdispC))",
+            "((EpsilonC / PolarTensorS) / (ETS - GapC))",
+            "((RhoC + DFS) * (AtomNumC / VBdispC))",
+            "((AtomNumC * DFS) + (AtomNumC / RhoC))",
+            "((PolarTensorS / EpsilonC) + (AtomNumC * DFC))",
+            "((EAS * DFS) / (|EpsilonC - GapS|))",
+            "((Hab / VBdispC) / (|EpsilonC - GapS|))",
+            "((GapC^3) / (DFS - DFC))"
+        ],
+        "coefficients": [
+            -0.010861352394632356,
+            -0.24706600981584778,
+            -9.510282017502929e-05,
+            1.042091282768097,
+            2.835909732687642,
+            -0.19662190438299987,
+            -0.15398277996740398,
+            -0.33409064592720616,
+            -0.329429595994571,
+            0.12285182153117395,
+            -4.814677988346642e-05,
+            -6.0058139963953804e-05,
+            -2.0785781651290408e-05,
+            0.012558661046792277,
+            -0.1668473242123891,
+            -0.001558656464481394
+        ],
+        "constant": -1.1246767421610413,
+        "rmse_val": 0.3800338184569816
+    },
+    "43": {
+        "alpha": 0.04192267435236916,
+        "expressions": [
+            "((exp(-1.0 * DFS)) - (PolarTensorS / AtomNumC))",
+            "((DFS^2) + (EpsilonC - IPS))",
+            "(ln(ETS) * (AtomNumC / VBdispC))",
+            "(sqrt(ETS) + (RhoC * DFS))",
+            "((exp(-1.0 * ETS)) - (EAS / IPS))",
+            "((GapS + CBdispC) - (EpsilonC - EAS))",
+            "(sqrt(IPS) - (EAS - DFS))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(sqrt(GapS) + (DFS + VBdispC))",
+            "((EpsilonC / PolarTensorS) / (ETS - GapC))",
+            "((RhoC - DFS) - (PolarTensorS / MolWtS))",
+            "((AtomNumC * DFS) + (AtomNumC / RhoC))",
+            "((PolarTensorS / EpsilonC) + (AtomNumC * DFC))",
+            "((EAS * DFS) / (|EpsilonC - GapS|))",
+            "((Hab / VBdispC) / (|EpsilonC - GapS|))",
+            "((GapC^3) / (DFS - DFC))"
+        ],
+        "coefficients": [
+            -0.004823574027655355,
+            -0.2577323801060145,
+            -1.4012405633190008e-05,
+            1.0491575600393153,
+            3.245118590360785,
+            -0.233008734885346,
+            -0.22717353859473083,
+            -0.38890161376756793,
+            -0.29687693803025306,
+            0.12322603773904554,
+            -0.0253913106230752,
+            -0.00023772828775577262,
+            0.0001412494272910349,
+            0.0026816632982558804,
+            -0.19845331670869645,
+            -0.001405249129695687
+        ],
+        "constant": -1.1647956873435459,
+        "rmse_val": 0.3585475009310213
+    },
+    "44": {
+        "alpha": 0.03999823395608933,
+        "expressions": [
+            "((exp(-1.0 * DFS)) - (PolarTensorS / AtomNumC))",
+            "((DFS^2) + (EpsilonC - IPS))",
+            "(ln(ETS) * (AtomNumC / VBdispC))",
+            "(sqrt(ETS) + (RhoC * DFS))",
+            "((exp(-1.0 * ETS)) - (EAS / IPS))",
+            "((GapS + CBdispC) - (EpsilonC - EAS))",
+            "(sqrt(IPS) - (EAS - DFS))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(sqrt(GapS) + (DFS + VBdispC))",
+            "((EpsilonC / PolarTensorS) / (ETS - GapC))",
+            "((RhoC - DFS) - (PolarTensorS / MolWtS))",
+            "((AtomNumC * DFS) + (AtomNumC / RhoC))",
+            "((PolarTensorS / EpsilonC) + (AtomNumC * DFC))",
+            "((EAS * DFS) / (|EpsilonC - GapS|))",
+            "((Hab / VBdispC) / (|EpsilonC - GapS|))",
+            "((GapC^3) / (DFS - DFC))",
+            "((CBdispC / Hab) / (EpsilonC - ETS))"
+        ],
+        "coefficients": [
+            -0.004930026986870494,
+            -0.23047264636700104,
+            -9.346662885931217e-06,
+            0.974486616927345,
+            2.730016744202454,
+            -0.2127617889735025,
+            -0.14529492866832094,
+            -0.24908026128803873,
+            -0.25028204110490143,
+            0.12041969489263062,
+            -0.024212986425127994,
+            -0.0002637003659222728,
+            0.0001396924028843452,
+            -0.009557598650908031,
+            -0.24171991567669332,
+            -0.001352417095708243,
+            -0.0016883841095644894
+        ],
+        "constant": -1.1566512995107372,
+        "rmse_val": 0.3832094582792613
+    },
+    "45": {
+        "alpha": 0.038162134079493565,
+        "expressions": [
+            "((exp(-1.0 * DFS)) - (PolarTensorS / AtomNumC))",
+            "((DFS^2) + (EpsilonC - IPS))",
+            "(ln(ETS) * (AtomNumC / VBdispC))",
+            "(sqrt(ETS) + (RhoC * DFS))",
+            "((exp(-1.0 * ETS)) - (EAS / IPS))",
+            "((GapS + CBdispC) - (EpsilonC - EAS))",
+            "(sqrt(IPS) - (EAS - DFS))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(sqrt(GapS) + (DFS + VBdispC))",
+            "((EpsilonC / PolarTensorS) / (ETS - GapC))",
+            "((RhoC - DFS) - (PolarTensorS / MolWtS))",
+            "((AtomNumC * DFS) + (AtomNumC / RhoC))",
+            "((PolarTensorS / EpsilonC) + (AtomNumC * DFC))",
+            "((EAS * DFS) / (|EpsilonC - GapS|))",
+            "((Hab / VBdispC) / (|EpsilonC - GapS|))",
+            "((GapC^3) / (DFS - DFC))",
+            "((CBdispC / Hab) / (EpsilonC - ETS))"
+        ],
+        "coefficients": [
+            -0.004930026986870494,
+            -0.23047264636700104,
+            -9.346662885931217e-06,
+            0.974486616927345,
+            2.730016744202454,
+            -0.2127617889735025,
+            -0.14529492866832094,
+            -0.24908026128803873,
+            -0.25028204110490143,
+            0.12041969489263062,
+            -0.024212986425127994,
+            -0.0002637003659222728,
+            0.0001396924028843452,
+            -0.009557598650908031,
+            -0.24171991567669332,
+            -0.001352417095708243,
+            -0.0016883841095644894
+        ],
+        "constant": -1.1566512995107372,
+        "rmse_val": 0.3832094582792613
+    },
+    "46": {
+        "alpha": 0.036410319493106746,
+        "expressions": [
+            "((exp(-1.0 * DFS)) - (PolarTensorS / AtomNumC))",
+            "((DFS^2) + (EpsilonC - IPS))",
+            "(ln(ETS) * (AtomNumC / VBdispC))",
+            "(sqrt(ETS) + (RhoC * DFS))",
+            "((exp(-1.0 * ETS)) - (EAS / IPS))",
+            "((GapS + CBdispC) - (EpsilonC - EAS))",
+            "(sqrt(IPS) - (EAS - DFS))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(sqrt(GapS) + (DFS + VBdispC))",
+            "((EpsilonC / PolarTensorS) / (ETS - GapC))",
+            "((RhoC - DFS) - (PolarTensorS / MolWtS))",
+            "((AtomNumC * DFS) + (AtomNumC / RhoC))",
+            "((PolarTensorS / EpsilonC) + (AtomNumC * DFC))",
+            "((Hab / VBdispC) / (|EpsilonC - GapS|))",
+            "((GapC^3) / (DFS - DFC))",
+            "(sqrt(ETC) + (RhoC * DFS))",
+            "((CBdispC / Hab) / (EpsilonC - ETS))"
+        ],
+        "coefficients": [
+            -0.0016921173355907257,
+            -0.259062001470397,
+            -2.030327061732552e-05,
+            -1.1605590103018324,
+            3.473442007504809,
+            -0.1920865017496976,
+            -0.2800870763691824,
+            -0.3557019565727612,
+            -0.049908317771546244,
+            0.13799042195183792,
+            -0.027976592687553113,
+            -0.0006877166095192831,
+            6.677983004348774e-05,
+            -0.19594283663970377,
+            -0.0019854537329866955,
+            1.9585763231005517,
+            -0.0012994489956124492
+        ],
+        "constant": -1.1280489154469575,
+        "rmse_val": 0.37842386175945625
+    },
+    "47": {
+        "alpha": 0.03473892112083116,
+        "expressions": [
+            "((exp(-1.0 * DFS)) - (PolarTensorS / AtomNumC))",
+            "((DFS^2) + (EpsilonC - IPS))",
+            "((DFS / AtomNumC) / (ETS - GapC))",
+            "(ln(ETS) * (AtomNumC / VBdispC))",
+            "(sqrt(ETS) + (RhoC * DFS))",
+            "((exp(-1.0 * ETS)) - (EAS / IPS))",
+            "((GapS + CBdispC) - (EpsilonC - EAS))",
+            "(sqrt(IPS) - (EAS - DFS))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(sqrt(GapS) + (DFS + VBdispC))",
+            "((EpsilonC / PolarTensorS) / (ETS - GapC))",
+            "((RhoC - DFS) - (PolarTensorS / MolWtS))",
+            "((AtomNumC * DFS) + (AtomNumC / RhoC))",
+            "((PolarTensorS / EpsilonC) + (AtomNumC * DFC))",
+            "((Hab / VBdispC) / (|EpsilonC - GapS|))",
+            "((GapC^3) / (DFS - DFC))",
+            "(sqrt(ETC) + (RhoC * DFS))",
+            "((CBdispC / Hab) / (EpsilonC - ETS))"
+        ],
+        "coefficients": [
+            0.005686362317618905,
+            -0.23636011900547765,
+            -0.11528211478948291,
+            -1.8651697929036146e-05,
+            -1.2837783993212033,
+            2.8996161126710933,
+            -0.1936918103471337,
+            -0.17466167244509184,
+            -0.15671396382106725,
+            -0.047980628656735295,
+            -0.29889419379940024,
+            -0.02746957585077263,
+            -0.0008318685050146098,
+            0.00018194008778611817,
+            -0.20527891462740777,
+            -0.0020673530570710637,
+            1.9570169099888808,
+            -0.001282311806807557
+        ],
+        "constant": -1.1156040961709783,
+        "rmse_val": 0.3827646538118643
+    },
+    "48": {
+        "alpha": 0.03314424749466426,
+        "expressions": [
+            "((exp(-1.0 * DFS)) - (PolarTensorS / AtomNumC))",
+            "((DFS^2) + (EpsilonC - IPS))",
+            "((DFS / AtomNumC) / (ETS - GapC))",
+            "(ln(ETS) * (AtomNumC / VBdispC))",
+            "(sqrt(ETS) + (RhoC * DFS))",
+            "((exp(-1.0 * ETS)) - (EAS / IPS))",
+            "((GapS + CBdispC) - (EpsilonC - EAS))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(sqrt(GapS) + (DFS + VBdispC))",
+            "((EpsilonC * DFS) - (EAS - IPS))",
+            "((EpsilonC / PolarTensorS) / (ETS - GapC))",
+            "((RhoC - DFS) - (PolarTensorS / MolWtS))",
+            "((AtomNumC * DFS) + (AtomNumC / RhoC))",
+            "((PolarTensorS / EpsilonC) + (AtomNumC * DFC))",
+            "((Hab / VBdispC) / (|EpsilonC - GapS|))",
+            "((GapC^3) / (DFS - DFC))",
+            "(sqrt(ETC) + (RhoC * DFS))",
+            "((CBdispC / Hab) / (EpsilonC - ETS))"
+        ],
+        "coefficients": [
+            0.0036610647415196464,
+            -0.14395777726888762,
+            -0.15027355866254752,
+            -1.698947387301425e-05,
+            -1.605925523178865,
+            1.5158252909712902,
+            -0.17774043433345801,
+            0.285672460638756,
+            -0.11828469260037648,
+            0.04276938889811752,
+            -0.42004810789075514,
+            -0.027276091299149027,
+            -0.0008580819701481735,
+            0.00019060655908783631,
+            -0.19423956125849762,
+            -0.0021469561152113233,
+            1.9334674443107613,
+            -0.001303302751660441
+        ],
+        "constant": -1.1000891177808643,
+        "rmse_val": 0.37781423293496497
+    },
+    "49": {
+        "alpha": 0.03162277660168379,
+        "expressions": [
+            "((exp(-1.0 * DFS)) - (PolarTensorS / AtomNumC))",
+            "((DFS^2) + (EpsilonC - IPS))",
+            "((DFS / AtomNumC) / (ETS - GapC))",
+            "(ln(ETS) * (AtomNumC / VBdispC))",
+            "(sqrt(ETS) + (RhoC * DFS))",
+            "((exp(-1.0 * ETS)) - (EAS / IPS))",
+            "((GapS + CBdispC) - (EpsilonC - EAS))",
+            "(sqrt(IPS) - (RhoC - DFS))",
+            "(sqrt(GapS) + (DFS + VBdispC))",
+            "((EpsilonC * DFS) - (EAS - IPS))",
+            "((EpsilonC / PolarTensorS) / (ETS - GapC))",
+            "((RhoC - DFS) - (PolarTensorS / MolWtS))",
+            "((AtomNumC * DFS) + (AtomNumC / RhoC))",
+            "((PolarTensorS / EpsilonC) + (AtomNumC * DFC))",
+            "((Hab / VBdispC) / (|EpsilonC - GapS|))",
+            "((GapC^3) / (DFS - DFC))",
+            "(sqrt(ETC) + (RhoC * DFS))",
+            "((CBdispC / Hab) / (EpsilonC - ETS))"
+        ],
+        "coefficients": [
+            0.0036610647415196464,
+            -0.14395777726888762,
+            -0.15027355866254752,
+            -1.698947387301425e-05,
+            -1.605925523178865,
+            1.5158252909712902,
+            -0.17774043433345801,
+            0.285672460638756,
+            -0.11828469260037648,
+            0.04276938889811752,
+            -0.42004810789075514,
+            -0.027276091299149027,
+            -0.0008580819701481735,
+            0.00019060655908783631,
+            -0.19423956125849762,
+            -0.0021469561152113233,
+            1.9334674443107613,
+            -0.001303302751660441
+        ],
+        "constant": -1.1000891177808643,
+        "rmse_val": 0.37781423293496497
+    }
+}

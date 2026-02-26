@@ -108,6 +108,7 @@ class PDAP:
             eta = min(1, Phi_value / self.C)
             v_k = Measure(support=[[x]], coefficients=[self.M * np.sign(p_u[x])])
             u_plus = u * (1 - eta) + v_k * eta
+            logging.info(f"Computing SSN in {len(u_plus.support)+1} dimensions")
             u, c = self.finite_dimensional_step(
                 u_plus,
                 c,
