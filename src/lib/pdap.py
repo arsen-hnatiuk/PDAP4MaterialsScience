@@ -105,7 +105,10 @@ class PDAP:
         x = np.argmax(np.abs(p_u))
         Phi_value = self.Phi(p_u, u, x, c)
         while Phi_value > tol:
-            eta = min(1, Phi_value / self.C)
+            eta = max(
+                min(1 - 10 * self.machine_precision, Phi_value / self.C),
+                10 * self.machine_precision,
+            )
             v_k = Measure(support=[[x]], coefficients=[self.M * np.sign(p_u[x])])
             u_plus = u * (1 - eta) + v_k * eta
             logging.info(f"Computing SSN in {len(u_plus.support)+1} dimensions")

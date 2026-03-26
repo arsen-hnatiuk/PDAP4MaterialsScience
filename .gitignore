@@ -2,6 +2,7 @@ __pycache__
 *.csv*
 *.pkl
 *.db
+*.json
 sissopp
 feature_space*
 models*

@@ -109,7 +109,6 @@ def sparsify_pdap(u_exact, n: int, features: np.ndarray, y: np.ndarray):
     return optimal_combination, optimal_coefficients
 
 
-# Initialization
 def initialize():
     df_features_target_units = pd.read_csv(initial_data_path, index_col=0)
     df_features_target = strip_units(df_features_target_units)
@@ -179,7 +178,7 @@ def cross_validation():
             logging.info(f"Fold {fold+1}, iteration {iteration+1}")
             cv_indices = indices_train_in[iteration]
             val_indices = indices_validation[iteration]
-            leave_out_idices = np.hstack((test_indices, train_indices[val_indices]))
+            leave_out_indices = np.hstack((test_indices, train_indices[val_indices]))
             inner_features = train_features[:, cv_indices]
             inner_y = y[cv_indices]
             validation_df = df_features.iloc[train_indices].iloc[val_indices]
@@ -190,7 +189,7 @@ def cross_validation():
             t = time.time()
             report = {}
             inputs, feature_space = get_sisso_inputs(
-                initial_data_path, dim=max_dim, leave_out_inds=leave_out_idices
+                initial_data_path, dim=max_dim, leave_out_inds=leave_out_indices
             )
             exp_sisso = SISSORegressor(inputs, feature_space)
             logging.getLogger().setLevel(logging.CRITICAL)  # Supress logging
@@ -420,32 +419,32 @@ if __name__ == "__main__":
     max_dim = 5
     if args.experiment == "bulk_modulus":
         alphas = np.logspace(-1.75, -0.75, 50).tolist()
-        path = f"bulk_modulus_cv_rung_{rung}"
+        path = f"results_cv/bulk_modulus_rung_{rung}"
         property = "bulk_modulus"
         initial_data_path = "raw_data/hi_sisso/clean_bulk_modulus.csv"
     elif args.experiment == "cohesive_energy":
         alphas = np.logspace(-2.5, -1.5, 50).tolist()
-        path = f"cohesive_energy_cv_rung_{rung}"
+        path = f"results_cv/cohesive_energy_rung_{rung}"
         property = "cohesive_energy"
         initial_data_path = "raw_data/hi_sisso/clean_cohesive_energy.csv"
     elif args.experiment == "lattice_constant":
         alphas = np.logspace(-3, -2, 50).tolist()
-        path = f"lattice_constant_cv_rung_{rung}"
+        path = f"results_cv/lattice_constant_rung_{rung}"
         property = "lattice_constant"
         initial_data_path = "raw_data/hi_sisso/clean_lattice_constant.csv"
     elif args.experiment == "band_gap":
         alphas = np.logspace(-1.5, -0.5, 50).tolist()
-        path = f"band_gap_cv_rung_{rung}"
+        path = f"results_cv/band_gap_rung_{rung}"
         property = "band_gap"
         initial_data_path = "raw_data/band_gap/clean_band_gap.csv"
     elif args.experiment == "singlet_fission":
         alphas = np.logspace(-1.5, -0.5, 50).tolist()
-        path = f"singlet_fission_cv_rung_{rung}"
+        path = f"results_cv/singlet_fission_rung_{rung}"
         property = "SF Driving Force"
         initial_data_path = "raw_data/singlet_fission/clean_singlet_fission.csv"
     elif args.experiment == "thermal_conductivity":
         alphas = np.logspace(-2, -1, 50).tolist()
-        path = f"thermal_conductivity_cv_rung_{rung}"
+        path = f"results_cv/thermal_conductivity_rung_{rung}"
         property = "log kappa_L"
         initial_data_path = (
             "raw_data/thermal_conductivity/clean_thermal_conductivity.csv"
