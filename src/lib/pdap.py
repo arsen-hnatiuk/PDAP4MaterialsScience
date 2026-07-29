@@ -43,6 +43,16 @@ class PDAP:
         self.ssn_steps = ssn_steps
         self.C = 4 * self.M**2 * self.norm_K**2  # Smoothness constant
 
+    def reinitialize(self):
+        # Reinitialize the object for a new value of alpha
+        self.g = lambda u: self.alpha * np.linalg.norm(u, ord=1)
+        self.j = lambda u, c: float(
+            0.5 * np.linalg.norm(self.residuum(u, c)) ** 2 + self.g(u.coefficients)
+        )
+        self.M_0 = float(min(self.M_0, self.j(self.u_0, self.c_0) / self.alpha))
+        self.M = self.M_0
+        self.C = 4 * self.M**2 * self.norm_K**2  # Smoothness constant
+
     def finite_dimensional_step(
         self,
         u: Measure,
@@ -98,6 +108,7 @@ class PDAP:
     ) -> tuple:
         self.M = min(self.M_0, float(self.j(u_0, c_0) / self.alpha))
         k = 0
+        t_0 = time.perf_counter()
         u = u_0.copy()
         c = c_0
         residuum_u = self.residuum(u, c)
@@ -139,4 +150,5 @@ class PDAP:
             u.coefficients[ind] /= self.K_norms[x[0]]
         u = u * self.target_norm
         c = c * self.target_norm
-        return u, c
+        total_time = time.perf_counter() - t_0
+        return u, c, total_time

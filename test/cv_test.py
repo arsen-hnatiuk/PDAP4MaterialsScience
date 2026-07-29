@@ -7,6 +7,7 @@ import json
 import time
 import argparse
 import sys
+from pathlib import Path
 import logging
 from itertools import combinations
 from sissopp import Inputs
@@ -147,6 +148,7 @@ def initialize():
 
 
 def cross_validation():
+    t = time.perf_counter()
     (
         indices_train_in,
         indices_train_out,
@@ -157,11 +159,16 @@ def cross_validation():
         full_target,
         df_features,
     ) = initialize()
+    initialization_time = time.perf_counter() - t
+    logging.info(f"Initialization time: {initialization_time}")
 
     sisso_time = 0
     pdap_time = 0
+    pdap_solution_time = 0
     all_sisso_rmses = []
+    all_sisso_dimensions = []
     all_pdap_rmses = []
+    all_pdap_dimensions = []
     for fold in range(len(indices_train_out)):
         train_indices = indices_train_out[fold]
         test_indices = indices_test[fold]
@@ -239,7 +246,8 @@ def cross_validation():
                 exp_pdap.M_0 = float(min(1e6, exp_pdap.j(u, c) / exp_pdap.alpha))
                 exp_pdap.M = exp_pdap.M_0
                 exp_pdap.C = 4 * exp_pdap.M**2 * exp_pdap.norm_K**2
-                u, c = exp_pdap.solve(tol=1e-10, u_0=u, c_0=c)
+                u, c, solution_time = exp_pdap.solve(tol=1e-10, u_0=u, c_0=c)
+                pdap_solution_time += solution_time
                 if len(u.coefficients):
                     positions, solution = sparsify_pdap(
                         u, len(u.coefficients), inner_features, inner_y
@@ -291,9 +299,9 @@ def cross_validation():
         logging.info(f"SISSO mean RMSEs: {sisso_mean_rmses}")
         sisso_std_rmses = sisso_rmses.std(axis=0)
         logging.info(f"SISSO std RMSEs: {sisso_std_rmses}")
-        best_dim_sisso = np.argmin(sisso_mean_rmses) + 1
+        best_dim_sisso = np.argmin(sisso_mean_rmses + sisso_std_rmses) + 1
         logging.info(
-            f"Best SISSO dimension: {best_dim_sisso} with RMSE {sisso_mean_rmses[best_dim_sisso-1]:.4f}"
+            f"Best SISSO dimension: {best_dim_sisso} with RMSE {sisso_mean_rmses[best_dim_sisso-1]:.4f} and std {sisso_std_rmses[best_dim_sisso-1]:.4f}"
         )
 
         inputs, feature_space = get_sisso_inputs(
@@ -315,12 +323,14 @@ def cross_validation():
         )
         logging.info(f"SISSO test RMSE: {rmse_test}")
         all_sisso_rmses.append(rmse_test)
+        all_sisso_dimensions.append(best_dim_sisso)
         report = {
             "cv_means": sisso_mean_rmses.tolist(),
             "cv_stds": sisso_std_rmses.tolist(),
             "expressions": selected_expressions.tolist(),
             "coefficients": selected_coefficients,
             "constant": constant,
+            "model_dim": float(best_dim_sisso),
             "rmse_test": rmse_test,
         }
         with open(f"{path}/sisso_{fold}.json", "w") as outfile:
@@ -335,13 +345,14 @@ def cross_validation():
         logging.info(f"PDAP mean RMSEs: {pdap_mean_rmses}")
         pdap_std_rmses = pdap_rmses.std(axis=0)
         logging.info(f"PDAP std RMSEs: {pdap_std_rmses}")
-        best_alpha_pos = np.argmin(pdap_mean_rmses)
+        best_alpha_pos = np.argmin(pdap_mean_rmses + pdap_std_rmses)
         best_alpha = alphas[best_alpha_pos]
         logging.info(
-            f"Best alpha: {best_alpha} with RMSE {pdap_mean_rmses[best_alpha_pos]:.4f}"
+            f"Best alpha: {best_alpha} with RMSE {pdap_mean_rmses[best_alpha_pos]:.4f} and std {pdap_std_rmses[best_alpha_pos]:.4f}"
         )
         exp_pdap = PDAP(K_transpose=train_features, target=y, alpha=best_alpha)
-        u, c = exp_pdap.solve(tol=1e-10)
+        u, c, solution_time = exp_pdap.solve(tol=1e-10)
+        pdap_solution_time += solution_time
         if len(u.coefficients):
             positions, solution = sparsify_pdap(
                 u, len(u.coefficients), train_features, y
@@ -363,6 +374,7 @@ def cross_validation():
         rmse_test = root_mean_squared_error(test_y, preds_test)
         logging.info(f"PDAP test RMSE: {rmse_test}")
         all_pdap_rmses.append(rmse_test)
+        all_pdap_dimensions.append(len(selected_coefficients))
         report = {
             "cv_means": pdap_mean_rmses.tolist(),
             "cv_stds": pdap_std_rmses.tolist(),
@@ -370,6 +382,7 @@ def cross_validation():
             "coefficients": selected_coefficients.tolist(),
             "constant": constant,
             "alpha": best_alpha,
+            "model_dim": float(len(selected_coefficients)),
             "rmse_test": rmse_test,
         }
         with open(f"{path}/pdap_{fold}.json", "w") as outfile:
@@ -386,6 +399,7 @@ def cross_validation():
         f"SISSO average test RMSE: {np.mean(all_sisso_rmses):.4f} +/- {np.std(all_sisso_rmses):.4f}"
     )
     logging.info(f"Total PDAP time: {pdap_time:.2f} seconds")
+    logging.info(f"Total PDAP solution time: {pdap_solution_time:.2f} seconds")
     logging.info(f"PDAP test RMSEs over folds: {all_pdap_rmses}")
     logging.info(
         f"PDAP average test RMSE: {np.mean(all_pdap_rmses):.4f} +/- {np.std(all_pdap_rmses):.4f}"
@@ -394,13 +408,19 @@ def cross_validation():
         "sisso_all": all_sisso_rmses,
         "sisso_mean": np.mean(all_sisso_rmses),
         "sisso_std": np.std(all_sisso_rmses),
+        "sisso_dim_mean": np.mean(all_sisso_dimensions),
+        "sisso_dim_std": np.std(all_sisso_dimensions),
         "sisso_time": sisso_time,
         "max_sisso_dim": max_dim,
         "alphas": alphas,
         "pdap_all": all_pdap_rmses,
         "pdap_mean": np.mean(all_pdap_rmses),
         "pdap_std": np.std(all_pdap_rmses),
+        "pdap_dim_mean": np.mean(all_pdap_dimensions),
+        "pdap_dim_std": np.std(all_pdap_dimensions),
         "pdap_time": pdap_time,
+        "pdap_solution_time": pdap_solution_time,
+        "initialization_time": initialization_time,
     }
     with open(f"{path}/final_report.json", "w") as outfile:
         json.dump(report, outfile, indent=4)
@@ -417,34 +437,40 @@ if __name__ == "__main__":
 
     rung = 2
     max_dim = 5
-    if args.experiment == "bulk_modulus":
+    if args.experiment == "band_gap":
+        alphas = np.logspace(-1.5, -0.5, 50).tolist()
+        path = f"results_cv/band_gap_rung_{rung}"
+        Path(path).mkdir(parents=True, exist_ok=True)
+        property = "band_gap"
+        initial_data_path = "raw_data/band_gap/clean_band_gap.csv"
+    elif args.experiment == "bulk_modulus":
         alphas = np.logspace(-1.75, -0.75, 50).tolist()
         path = f"results_cv/bulk_modulus_rung_{rung}"
+        Path(path).mkdir(parents=True, exist_ok=True)
         property = "bulk_modulus"
         initial_data_path = "raw_data/hi_sisso/clean_bulk_modulus.csv"
     elif args.experiment == "cohesive_energy":
-        alphas = np.logspace(-2.5, -1.5, 50).tolist()
+        alphas = np.logspace(-2.75, -0.75, 50).tolist()
         path = f"results_cv/cohesive_energy_rung_{rung}"
+        Path(path).mkdir(parents=True, exist_ok=True)
         property = "cohesive_energy"
         initial_data_path = "raw_data/hi_sisso/clean_cohesive_energy.csv"
     elif args.experiment == "lattice_constant":
-        alphas = np.logspace(-3, -2, 50).tolist()
+        alphas = np.logspace(-3, -1.5, 50).tolist()
         path = f"results_cv/lattice_constant_rung_{rung}"
+        Path(path).mkdir(parents=True, exist_ok=True)
         property = "lattice_constant"
         initial_data_path = "raw_data/hi_sisso/clean_lattice_constant.csv"
-    elif args.experiment == "band_gap":
-        alphas = np.logspace(-1.5, -0.5, 50).tolist()
-        path = f"results_cv/band_gap_rung_{rung}"
-        property = "band_gap"
-        initial_data_path = "raw_data/band_gap/clean_band_gap.csv"
     elif args.experiment == "singlet_fission":
-        alphas = np.logspace(-1.5, -0.5, 50).tolist()
+        alphas = np.logspace(-1.75, -0.25, 50).tolist()
         path = f"results_cv/singlet_fission_rung_{rung}"
+        Path(path).mkdir(parents=True, exist_ok=True)
         property = "SF Driving Force"
         initial_data_path = "raw_data/singlet_fission/clean_singlet_fission.csv"
     elif args.experiment == "thermal_conductivity":
-        alphas = np.logspace(-2, -1, 50).tolist()
+        alphas = np.logspace(-2.75, -0.25, 50).tolist()
         path = f"results_cv/thermal_conductivity_rung_{rung}"
+        Path(path).mkdir(parents=True, exist_ok=True)
         property = "log kappa_L"
         initial_data_path = (
             "raw_data/thermal_conductivity/clean_thermal_conductivity.csv"
