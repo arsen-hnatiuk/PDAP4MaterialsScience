@@ -1,6 +1,6 @@
 {
-    "data_file": "results_ext/lattice_constant_rung_2/with_model_features_fold_4.csv",
-    "property_key": "lattice_constant",
+    "data_file": "results_ext/bulk_modulus_rung_2/no_model_features_fold_4.csv",
+    "property_key": "bulk_modulus",
     "desc_dim": 5,
     "n_sis_select": 50,
     "max_rung": 2,

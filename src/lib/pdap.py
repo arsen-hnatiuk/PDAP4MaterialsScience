@@ -24,7 +24,7 @@ class PDAP:
         self.K_transpose = np.divide(K_transpose, self.K_norms.reshape(-1, 1))
         self.target_norm = np.linalg.norm(target)
         self.target = target / self.target_norm
-        self.norm_K = np.max(np.linalg.norm(self.K_transpose, axis=1))
+        self.norm_K = 1
         self.alpha = alpha
         self.residuum = (
             lambda u, c: u.duality_pairing(self.K_transpose) + c - self.target

@@ -172,6 +172,9 @@ def cross_validation():
     initialization_time = time.perf_counter() - t
     logging.info(f"Initialization time: {initialization_time}")
 
+    initial_feature_size = len(initial_expressions)
+    expanded_feature_sizes = []
+
     sisso_time = 0
     sisso_model_time = 0
     pdap_time = 0
@@ -264,6 +267,8 @@ def cross_validation():
         no_model_expressions, no_model_units, no_model_features = generate_features(
             no_model_df_path
         )
+        fold_feature_size = len(no_model_expressions)
+        expanded_feature_sizes.append(fold_feature_size)
         pdap_train_features = no_model_features[:, train_indices]
         pdap_report.update(
             {
@@ -592,6 +597,11 @@ def cross_validation():
     logging.info(
         "==============================================================================="
     )
+    logging.info(f"Initial feature set size: {initial_feature_size}")
+    logging.info(f"All expanded feature set sizes: {expanded_feature_sizes}")
+    logging.info(
+        f"Average expanded feature set sizes: {np.mean(expanded_feature_sizes):.4f} +/- {np.std(expanded_feature_sizes):.4f}"
+    )
     logging.info(f"Total SISSO time: {sisso_time:.2f} seconds")
     logging.info(f"SISSO test RMSEs over folds: {all_sisso_rmses}")
     logging.info(
@@ -608,6 +618,7 @@ def cross_validation():
     logging.info(
         f"PDAP average test RMSE: {np.mean(all_pdap_rmses):.4f} +/- {np.std(all_pdap_rmses):.4f}"
     )
+    logging.info(f"Initialization time: {initialization_time:.2f}")
     report = {
         "max_sisso_dim": max_dim,
         "sisso_all": all_sisso_rmses,
@@ -631,6 +642,10 @@ def cross_validation():
         "pdap_time": pdap_time,
         "pdap_solution_time": pdap_solution_time,
         "initialization_time": initialization_time,
+        "initial_feature_size": {initial_feature_size},
+        "all_expanded_feature_sizes": expanded_feature_sizes,
+        "mean_expanded_feature_sizes": np.mean(expanded_feature_sizes),
+        "std_expanded_feature_sizes": np.std(expanded_feature_sizes),
     }
     with open(f"{path}/final_report.json", "w") as outfile:
         json.dump(report, outfile, indent=4)

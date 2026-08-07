@@ -404,6 +404,7 @@ def cross_validation():
     logging.info(
         f"PDAP average test RMSE: {np.mean(all_pdap_rmses):.4f} +/- {np.std(all_pdap_rmses):.4f}"
     )
+    logging.info(f"Initialization time: {initialization_time:.2f}")
     report = {
         "sisso_all": all_sisso_rmses,
         "sisso_mean": np.mean(all_sisso_rmses),
