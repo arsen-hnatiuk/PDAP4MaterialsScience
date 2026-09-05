@@ -642,7 +642,7 @@ def cross_validation():
         "pdap_time": pdap_time,
         "pdap_solution_time": pdap_solution_time,
         "initialization_time": initialization_time,
-        "initial_feature_size": {initial_feature_size},
+        "initial_feature_size": initial_feature_size,
         "all_expanded_feature_sizes": expanded_feature_sizes,
         "mean_expanded_feature_sizes": np.mean(expanded_feature_sizes),
         "std_expanded_feature_sizes": np.std(expanded_feature_sizes),
