@@ -1,3 +1,8 @@
+"""
+Generate plots that appear in the paper.
+The hard-coded vaules were taken directly from the experimental results.
+"""
+
 import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
@@ -11,7 +16,7 @@ data_sets = [
     "Bulk modulus",
     "Cohesive energy",
     "Lattice constant",
-    "Singlet fission",
+    "SF driving force",
     "Thermal conductivity",
 ]
 property_names = [
@@ -23,12 +28,12 @@ property_names = [
     "log kappa_L",
 ]
 data_paths = [
-    "raw_data/band_gap/clean_band_gap.csv",
-    "raw_data/hi_sisso/clean_bulk_modulus.csv",
-    "raw_data/hi_sisso/clean_cohesive_energy.csv",
-    "raw_data/hi_sisso/clean_lattice_constant.csv",
-    "raw_data/singlet_fission/clean_singlet_fission.csv",
-    "raw_data/thermal_conductivity/clean_thermal_conductivity.csv",
+    "data/band_gap/clean_band_gap.csv",
+    "data/hi_sisso/clean_bulk_modulus.csv",
+    "data/hi_sisso/clean_cohesive_energy.csv",
+    "data/hi_sisso/clean_lattice_constant.csv",
+    "data/sf_driving_force/clean_sf_driving_force.csv",
+    "data/thermal_conductivity/clean_thermal_conductivity.csv",
 ]
 true_stds = []
 # Compute ground truth standard deviation
@@ -70,7 +75,7 @@ ax.set_xticks(ind)
 ax.set_xticklabels(data_sets, rotation=45, ha="right")
 ax.set_ylim(0, 0.75)
 ax.legend(loc="upper center")
-plt.savefig(results_dir / "simple_rmses.png", bbox_inches="tight")
+plt.savefig(results_dir / "direct_rmses.png", bbox_inches="tight")
 plt.close()
 
 # Hierarchical experiment standardized RMSE
