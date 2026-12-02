@@ -20,4 +20,4 @@ The results of the tests are saved in `test/results_direct/` and `test/results_h
 
 To generate the plots that appear in the paper, use the `test/generate_plots.py` script. It uses hard-coded vaules that were taken directly from the experimental results.
 
-Lastly, the notebook `test/process_data_and_models.ipynb` contains example code for preprocessing materials data into a SISSO-readable format, as well as code to format the computed models into a Tex-friendly form.
+The clean input data needs to be in the folder `test/data/<target_property>/clean_<target_property>.csv`. The first column has to be the unique data point identifier and the name of the column has to start with "#". This column will not be used in the symbolic feature generation. If a feature has a unit, it should appear in parentheses after the feature name. If the feature has a definition range, it should appear after a pipe "|" inside square brackets after the feature name and its unit. The column header of a feature with both a unit and a definition range should look like this: `L_min_prim (AA) | [1.0; 100.0]`. The target property follows the same rules as the features.
