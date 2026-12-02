@@ -440,43 +440,29 @@ if __name__ == "__main__":
     max_dim = 5
     if args.target == "band_gap":
         alphas = np.logspace(-1.5, -0.5, 50).tolist()
-        path = f"results_direct/band_gap_rung_{rung}"
-        Path(path).mkdir(parents=True, exist_ok=True)
         property = "band_gap"
-        initial_data_path = "data/band_gap/clean_band_gap.csv"
     elif args.target == "bulk_modulus":
         alphas = np.logspace(-1.75, -0.75, 50).tolist()
-        path = f"results_direct/bulk_modulus_rung_{rung}"
-        Path(path).mkdir(parents=True, exist_ok=True)
         property = "bulk_modulus"
-        initial_data_path = "data/hi_sisso/clean_bulk_modulus.csv"
     elif args.target == "cohesive_energy":
         alphas = np.logspace(-2.75, -0.75, 50).tolist()
-        path = f"results_direct/cohesive_energy_rung_{rung}"
-        Path(path).mkdir(parents=True, exist_ok=True)
         property = "cohesive_energy"
-        initial_data_path = "data/hi_sisso/clean_cohesive_energy.csv"
     elif args.target == "lattice_constant":
         alphas = np.logspace(-3, -1.5, 50).tolist()
-        path = f"results_direct/lattice_constant_rung_{rung}"
-        Path(path).mkdir(parents=True, exist_ok=True)
         property = "lattice_constant"
-        initial_data_path = "data/hi_sisso/clean_lattice_constant.csv"
     elif args.target == "sf_driving_force":
         alphas = np.logspace(-1.75, -0.25, 50).tolist()
-        path = f"results_direct/sf_driving_force_rung_{rung}"
-        Path(path).mkdir(parents=True, exist_ok=True)
         property = "SF Driving Force"
-        initial_data_path = "data/sf_driving_force/clean_sf_driving_force.csv"
     elif args.target == "thermal_conductivity":
         alphas = np.logspace(-2.75, -0.25, 50).tolist()
-        path = f"results_direct/thermal_conductivity_rung_{rung}"
-        Path(path).mkdir(parents=True, exist_ok=True)
         property = "log kappa_L"
-        initial_data_path = "data/thermal_conductivity/clean_thermal_conductivity.csv"
     else:
         raise ValueError(
             "Target property must be one of ['bulk_modulus', 'cohesive_energy', 'lattice_constant', 'band_gap', 'sf_driving_force', 'thermal_conductivity']"
         )
+
+    path = f"results_direct/{args.target}_rung_{rung}"
+    Path(path).mkdir(parents=True, exist_ok=True)
+    initial_data_path = f"data/{args.target}/clean_{args.target}.csv"
 
     cross_validation()

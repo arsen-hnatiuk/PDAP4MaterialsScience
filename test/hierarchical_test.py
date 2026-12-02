@@ -664,49 +664,34 @@ if __name__ == "__main__":
     max_dim = 5
     if args.target == "band_gap":
         alphas = np.logspace(-1.5, -0.5, 50).tolist()
-        path = f"results_hierarchical/band_gap_rung_{rung}"
-        Path(path).mkdir(parents=True, exist_ok=True)
         property = "band_gap"
         property_unit = "eV"
-        initial_data_path = "data/band_gap/clean_band_gap.csv"
     elif args.target == "bulk_modulus":
         alphas = np.logspace(-1.75, -0.75, 50).tolist()
-        path = f"results_hierarchical/bulk_modulus_rung_{rung}"
-        Path(path).mkdir(parents=True, exist_ok=True)
         property = "bulk_modulus"
         property_unit = "eV/AA^3"
-        initial_data_path = "data/hi_sisso/clean_bulk_modulus.csv"
     elif args.target == "cohesive_energy":
         alphas = np.logspace(-2.75, -0.75, 50).tolist()
-        path = f"results_hierarchical/cohesive_energy_rung_{rung}"
-        Path(path).mkdir(parents=True, exist_ok=True)
         property = "cohesive_energy"
         property_unit = "eV/atom"
-        initial_data_path = "data/hi_sisso/clean_cohesive_energy.csv"
     elif args.target == "lattice_constant":
         alphas = np.logspace(-3, -1.5, 50).tolist()
-        path = f"results_hierarchical/lattice_constant_rung_{rung}"
-        Path(path).mkdir(parents=True, exist_ok=True)
         property = "lattice_constant"
         property_unit = "AA"
-        initial_data_path = "data/hi_sisso/clean_lattice_constant.csv"
     elif args.target == "sf_driving_force":
         alphas = np.logspace(-1.75, -0.25, 50).tolist()
-        path = f"results_hierarchical/sf_driving_force_rung_{rung}"
-        Path(path).mkdir(parents=True, exist_ok=True)
         property = "SF Driving Force"
         property_unit = "eV"
-        initial_data_path = "data/sf_driving_force/clean_sf_driving_force.csv"
     elif args.target == "thermal_conductivity":
         alphas = np.logspace(-2.75, -0.25, 50).tolist()
-        path = f"results_hierarchical/thermal_conductivity_rung_{rung}"
-        Path(path).mkdir(parents=True, exist_ok=True)
         property = "log kappa_L"
         property_unit = "Unitless"
-        initial_data_path = "data/thermal_conductivity/clean_thermal_conductivity.csv"
     else:
         raise ValueError(
             "Target property must be one of ['bulk_modulus', 'cohesive_energy', 'lattice_constant', 'band_gap', 'sf_driving_force', 'thermal_conductivity']"
         )
+    path = f"results_hierarchical/{args.target}_rung_{rung}"
+    Path(path).mkdir(parents=True, exist_ok=True)
+    initial_data_path = f"data/{args.target}/clean_{args.target}.csv"
 
     cross_validation()
