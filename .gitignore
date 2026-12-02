@@ -1,1 +1,11 @@
 __pycache__
+*.csv*
+*.pkl
+*.db
+*.json
+sissopp
+feature_space*
+models*
+raw_data*
+processed_data*
+=1.16.0

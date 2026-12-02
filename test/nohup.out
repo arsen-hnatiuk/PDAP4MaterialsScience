@@ -1,0 +1,42 @@
+Authorization required, but no authorization protocol specified
+
+Authorization required, but no authorization protocol specified
+
+Authorization required, but no authorization protocol specified
+
+Time to generate feat space: 11.3381 s
+INFO:root:&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+INFO:root:Fold 1, iteration 1
+Time to generate feat space: 10.9818 s
+Projection time: 0.0893929 s
+Time to get best features on rank : 0.000280142 s
+Complete final combination/selection from all ranks: 0.000478029 s
+Time for SIS: 0.230235 s
+Time for l0-norm: 0.0707829 s
+Projection time: 0.097883 s
+Time to get best features on rank : 0.000237942 s
+Complete final combination/selection from all ranks: 0.000490904 s
+Time for SIS: 0.260354 s
+Time for l0-norm: 0.00376797 s
+Projection time: 0.094743 s
+Time to get best features on rank : 0.000225782 s
+Complete final combination/selection from all ranks: 0.000532866 s
+Time for SIS: 0.249055 s
+Time for l0-norm: 0.058759 s
+Projection time: 0.0980749 s
+Time to get best features on rank : 0.000252008 s
+Complete final combination/selection from all ranks: 0.000480175 s
+Time for SIS: 0.255836 s
+Time for l0-norm: 7.43411 s
+Projection time: 0.0909131 s
+Time to get best features on rank : 0.000223875 s
+Complete final combination/selection from all ranks: 0.000481844 s
+Time for SIS: 0.235322 s
+Time for l0-norm: 1582.48 s
+Generated feature space of shape (1062727, 504)
+Traceback (most recent call last):
+  File "/vol/cs-hu/hnatiuar@hu-berlin.de/Dokumente/sisso/test/cv_test.py", line 400, in <module>
+    cross_validation()
+  File "/vol/cs-hu/hnatiuar@hu-berlin.de/Dokumente/sisso/test/cv_test.py", line 192, in cross_validation
+    exp_sisso.fit()
+KeyboardInterrupt

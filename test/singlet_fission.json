@@ -1,0 +1,28 @@
+{
+    "data_file": "raw_data/singlet_fission_clean_reduced.csv",
+    "property_key": "SF Driving Force",
+    "desc_dim": 2,
+    "n_sis_select": 10,
+    "max_rung": 3,
+    "calc_type": "regression",
+    "min_abs_feat_val": 1e-25,
+    "max_abs_feat_val": 1e20,
+    "n_residual": 10,
+    "n_models_store": 1,
+    "leave_out_frac": 0.0,
+    "leave_out_inds": [],
+    "opset": [
+        "add",
+        "sub",
+        "mult",
+        "div",
+        "abs",
+        "exp",
+        "log",
+        "sqrt",
+        "cbrt",
+        "sq",
+        "cb",
+        "inv"
+    ]
+}
