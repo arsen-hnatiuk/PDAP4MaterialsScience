@@ -1,15 +1,15 @@
 # PDAP4MaterialScience
 Code to reproduce the experiments in 
 
-To run the code, install the sissopp_env conda environment from https://gitlab.com/sissopp_developers/sissopp.
+To run the code, install the `sissopp_env` conda environment from https://gitlab.com/sissopp_developers/sissopp.
 
-Then, in that environment, run
+Then, in that environment and from the `test` directory, run
 ```
-python test/direct_test.py --experiment <target property>
+python direct_test.py --experiment <target property>
 ```
 for the direct experiment, and
 ```
-python test/hierarchical_test.py --experiment <target property>
+python hierarchical_test.py --experiment <target property>
 ```
 for the hierarchical experiment. The target properties are
 ```
