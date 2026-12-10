@@ -3,9 +3,13 @@ __pycache__
 *.pkl
 *.db
 *.json
+*.out
+*.png
 sissopp
+plots*
 feature_space*
 models*
 raw_data*
+data*
 processed_data*
 =1.16.0

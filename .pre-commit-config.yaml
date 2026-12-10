@@ -11,12 +11,3 @@ repos:
     rev: 24.4.0
     hooks:
     -   id: black
--   repo: local
-    hooks:
-    -   id: update-dependencies
-        name: update-dependencies
-        entry: ./update-dependencies.sh
-        language: script
-        files: ""
-        always_run: true
-        stages: [commit]
