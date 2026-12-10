@@ -1,4 +1,4 @@
-# PDAP4MaterialScience
+# PDAP4MaterialsScience
 Code to reproduce the experiments in 
 
 To run the code, install the `sissopp_env` conda environment from https://gitlab.com/sissopp_developers/sissopp.
